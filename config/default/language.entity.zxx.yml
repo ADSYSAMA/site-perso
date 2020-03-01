@@ -1,0 +1,11 @@
+uuid: 80eaa7c7-e7b4-4f9d-841a-a587f7801b7b
+langcode: fr
+status: true
+dependencies: {  }
+_core:
+  default_config_hash: 35CefWbnzaiytcg3acexxz_GTvuwIjYd_ZTcmmR-tXA
+id: zxx
+label: 'Non applicable'
+direction: ltr
+weight: 3
+locked: true

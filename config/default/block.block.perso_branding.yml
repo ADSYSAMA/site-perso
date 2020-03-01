@@ -1,0 +1,25 @@
+uuid: d3341814-518f-4c4b-9d60-fb6318be0900
+langcode: fr
+status: true
+dependencies:
+  module:
+    - system
+  theme:
+    - perso
+_core:
+  default_config_hash: NDwadleLD3YVSbDUaakxyYZyINYtkFtOVGShfq4kWy8
+id: perso_branding
+theme: perso
+region: header
+weight: 0
+provider: null
+plugin: system_branding_block
+settings:
+  id: system_branding_block
+  label: 'Marque du site'
+  provider: system
+  label_display: '0'
+  use_site_logo: true
+  use_site_name: true
+  use_site_slogan: true
+visibility: {  }
