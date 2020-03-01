@@ -1,0 +1,10 @@
+uuid: 7e0c2a4b-571c-4ed8-b1b8-14616bc519f3
+langcode: fr
+status: true
+dependencies:
+  module:
+    - tour
+id: tour.token
+label: Token
+targetEntityType: tour
+cache: true
