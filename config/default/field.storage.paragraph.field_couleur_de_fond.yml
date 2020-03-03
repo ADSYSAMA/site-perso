@@ -1,0 +1,20 @@
+uuid: 28966e33-2a33-4ba7-9bf8-ac6dc9b868e2
+langcode: fr
+status: true
+dependencies:
+  module:
+    - color_field
+    - paragraphs
+id: paragraph.field_couleur_de_fond
+field_name: field_couleur_de_fond
+entity_type: paragraph
+type: color_field_type
+settings:
+  format: '#HEXHEX'
+module: color_field
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

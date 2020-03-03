@@ -1,0 +1,31 @@
+uuid: 2bd60009-48e3-4bb9-8511-1fc3a8b98a78
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_strates
+    - node.type.page_accueil
+    - paragraphs.paragraphs_type.strate_couleur_texte
+  module:
+    - entity_reference_revisions
+id: node.page_accueil.field_strates
+field_name: field_strates
+entity_type: node
+bundle: page_accueil
+label: Strates
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    negate: 0
+    target_bundles:
+      strate_couleur_texte: strate_couleur_texte
+    target_bundles_drag_drop:
+      strate_couleur_texte:
+        enabled: true
+        weight: 2
+field_type: entity_reference_revisions

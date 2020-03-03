@@ -1,0 +1,23 @@
+uuid: 2cf675bc-a530-4e84-88af-977f744edffc
+langcode: fr
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.page_accueil.field_strates
+    - node.type.page_accueil
+  module:
+    - user
+id: node.page_accueil.teaser
+targetEntityType: node
+bundle: page_accueil
+mode: teaser
+content:
+  links:
+    weight: 100
+    settings: {  }
+    third_party_settings: {  }
+    region: content
+hidden:
+  field_strates: true
+  langcode: true

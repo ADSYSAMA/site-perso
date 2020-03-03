@@ -1,0 +1,21 @@
+uuid: 7db0353d-d9ec-4128-a035-764492dd1441
+langcode: fr
+status: true
+dependencies:
+  module:
+    - paragraphs
+id: paragraph.field_texte_secondaire
+field_name: field_texte_secondaire
+entity_type: paragraph
+type: string
+settings:
+  max_length: 255
+  is_ascii: false
+  case_sensitive: false
+module: core
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

@@ -1,0 +1,11 @@
+uuid: 1b16a4bc-c107-4d63-b9ea-6007315c9b64
+langcode: fr
+status: true
+dependencies:
+  config:
+    - node.type.page_accueil
+id: node.page_accueil
+target_entity_type_id: node
+target_bundle: page_accueil
+default_langcode: site_default
+language_alterable: false

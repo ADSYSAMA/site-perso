@@ -1,0 +1,22 @@
+uuid: 56f46e84-9638-44ac-a0f7-219e2656fb5d
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_couleur_de_fond
+    - paragraphs.paragraphs_type.strate_couleur_texte
+  module:
+    - color_field
+id: paragraph.strate_couleur_texte.field_couleur_de_fond
+field_name: field_couleur_de_fond
+entity_type: paragraph
+bundle: strate_couleur_texte
+label: 'Couleur de fond'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  opacity: 0
+field_type: color_field_type
