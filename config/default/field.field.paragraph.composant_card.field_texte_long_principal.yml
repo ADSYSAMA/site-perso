@@ -1,0 +1,21 @@
+uuid: 1bf9a696-b88c-46a8-98a4-b8acfc815c84
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_texte_long_principal
+    - paragraphs.paragraphs_type.composant_card
+  module:
+    - text
+id: paragraph.composant_card.field_texte_long_principal
+field_name: field_texte_long_principal
+entity_type: paragraph
+bundle: composant_card
+label: 'Texte principal'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

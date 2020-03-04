@@ -1,0 +1,10 @@
+uuid: 8602acc9-30fa-4d53-80b3-5d261564ca0c
+langcode: fr
+status: true
+dependencies: {  }
+id: composant_card
+label: 'Composant card'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

@@ -1,0 +1,10 @@
+uuid: 59bb40ff-6b8f-414e-af30-14b0714b9385
+langcode: fr
+status: true
+dependencies:
+  module:
+    - media
+id: media.moyen
+label: Moyen
+targetEntityType: media
+cache: true

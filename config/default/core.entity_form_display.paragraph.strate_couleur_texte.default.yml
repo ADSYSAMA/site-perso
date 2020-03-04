@@ -4,11 +4,11 @@ status: true
 dependencies:
   config:
     - field.field.paragraph.strate_couleur_texte.field_couleur_de_fond
-    - field.field.paragraph.strate_couleur_texte.field_texte_principal
-    - field.field.paragraph.strate_couleur_texte.field_texte_secondaire
+    - field.field.paragraph.strate_couleur_texte.field_textes
     - paragraphs.paragraphs_type.strate_couleur_texte
   module:
     - color_field
+    - paragraphs
 id: paragraph.strate_couleur_texte.default
 targetEntityType: paragraph
 bundle: strate_couleur_texte
@@ -20,21 +20,17 @@ content:
     third_party_settings: {  }
     type: color_field_widget_html5
     region: content
-  field_texte_principal:
-    weight: 0
+  field_textes:
+    type: entity_reference_paragraphs
+    weight: 3
     settings:
-      size: 60
-      placeholder: ''
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
     third_party_settings: {  }
-    type: string_textfield
-    region: content
-  field_texte_secondaire:
-    weight: 1
-    settings:
-      size: 60
-      placeholder: ''
-    third_party_settings: {  }
-    type: string_textfield
     region: content
 hidden:
   created: true

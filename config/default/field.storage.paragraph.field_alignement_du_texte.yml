@@ -1,0 +1,30 @@
+uuid: 9b2fe614-cba7-492f-8d50-db61464f7044
+langcode: fr
+status: true
+dependencies:
+  module:
+    - options
+    - paragraphs
+id: paragraph.field_alignement_du_texte
+field_name: field_alignement_du_texte
+entity_type: paragraph
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: justify-content-lg-start
+      label: Gauche
+    -
+      value: justify-content-lg-center
+      label: Centre
+    -
+      value: justify-content-lg-end
+      label: Droite
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: 1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

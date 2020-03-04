@@ -1,0 +1,10 @@
+uuid: e5212ca6-cd5b-48c9-8080-dc6dd565ba83
+langcode: fr
+status: true
+dependencies: {  }
+id: strate_cards
+label: 'Strate cards'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

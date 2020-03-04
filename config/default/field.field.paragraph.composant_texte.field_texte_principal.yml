@@ -1,18 +1,18 @@
-uuid: 3dbe9a3e-356c-43dd-9d43-9212570e67aa
+uuid: 7f4f0b59-792e-4717-b14b-55c188d6d5ea
 langcode: fr
 status: true
 dependencies:
   config:
     - field.storage.paragraph.field_texte_principal
-    - paragraphs.paragraphs_type.strate_couleur_texte
-id: paragraph.strate_couleur_texte.field_texte_principal
+    - paragraphs.paragraphs_type.composant_texte
+id: paragraph.composant_texte.field_texte_principal
 field_name: field_texte_principal
 entity_type: paragraph
-bundle: strate_couleur_texte
-label: 'Texte principal'
+bundle: composant_texte
+label: Texte
 description: ''
 required: true
-translatable: false
+translatable: true
 default_value: {  }
 default_value_callback: ''
 settings: {  }

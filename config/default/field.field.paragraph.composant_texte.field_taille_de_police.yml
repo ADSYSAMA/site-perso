@@ -1,0 +1,21 @@
+uuid: 1657fcfd-cb3c-4d4d-a626-754fc208810d
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_taille_de_police
+    - paragraphs.paragraphs_type.composant_texte
+  module:
+    - options
+id: paragraph.composant_texte.field_taille_de_police
+field_name: field_taille_de_police
+entity_type: paragraph
+bundle: composant_texte
+label: 'Taille de police'
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string

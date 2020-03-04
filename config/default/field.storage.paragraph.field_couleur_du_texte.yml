@@ -1,18 +1,17 @@
-uuid: 7db0353d-d9ec-4128-a035-764492dd1441
+uuid: b1b9931c-43ca-4dcf-8300-416b69595523
 langcode: fr
 status: true
 dependencies:
   module:
+    - color_field
     - paragraphs
-id: paragraph.field_texte_secondaire
-field_name: field_texte_secondaire
+id: paragraph.field_couleur_du_texte
+field_name: field_couleur_du_texte
 entity_type: paragraph
-type: string
+type: color_field_type
 settings:
-  max_length: 255
-  is_ascii: false
-  case_sensitive: false
-module: core
+  format: '#HEXHEX'
+module: color_field
 locked: false
 cardinality: 1
 translatable: true

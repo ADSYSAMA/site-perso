@@ -1,0 +1,19 @@
+uuid: 6da25873-1f2e-42ab-9ffb-eee304fa5919
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_texte_principal
+    - paragraphs.paragraphs_type.composant_card
+id: paragraph.composant_card.field_texte_principal
+field_name: field_texte_principal
+entity_type: paragraph
+bundle: composant_card
+label: 'Titre principal'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

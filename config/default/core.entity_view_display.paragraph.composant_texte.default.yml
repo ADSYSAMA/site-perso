@@ -1,0 +1,50 @@
+uuid: c670dbfd-aead-463f-92e4-1d5875070a79
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.composant_texte.field_alignement_du_texte
+    - field.field.paragraph.composant_texte.field_couleur_du_texte
+    - field.field.paragraph.composant_texte.field_taille_de_police
+    - field.field.paragraph.composant_texte.field_texte_principal
+    - paragraphs.paragraphs_type.composant_texte
+  module:
+    - color_field
+    - options
+id: paragraph.composant_texte.default
+targetEntityType: paragraph
+bundle: composant_texte
+mode: default
+content:
+  field_alignement_du_texte:
+    weight: 4
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    type: list_key
+    region: content
+  field_couleur_du_texte:
+    weight: 1
+    label: hidden
+    settings:
+      format: hex
+      opacity: '1'
+    third_party_settings: {  }
+    type: color_field_formatter_text
+    region: content
+  field_taille_de_police:
+    weight: 0
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    type: list_key
+    region: content
+  field_texte_principal:
+    weight: 3
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    type: string
+    region: content
+hidden: {  }

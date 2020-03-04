@@ -1,0 +1,29 @@
+uuid: e882a799-4026-4a19-9fba-605ba21bc4a0
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.strate_cards.field_cards
+    - paragraphs.paragraphs_type.strate_cards
+  module:
+    - paragraphs
+id: paragraph.strate_cards.default
+targetEntityType: paragraph
+bundle: strate_cards
+mode: default
+content:
+  field_cards:
+    type: entity_reference_paragraphs
+    weight: 0
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+    third_party_settings: {  }
+    region: content
+hidden:
+  created: true
+  status: true

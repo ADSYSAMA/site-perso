@@ -1,0 +1,55 @@
+uuid: f429b40d-1ad7-4ff3-9639-ef2bb9000f0e
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.composant_card.field_image
+    - field.field.paragraph.composant_card.field_lien
+    - field.field.paragraph.composant_card.field_texte_long_principal
+    - field.field.paragraph.composant_card.field_texte_principal
+    - paragraphs.paragraphs_type.composant_card
+  module:
+    - link
+    - text
+id: paragraph.composant_card.default
+targetEntityType: paragraph
+bundle: composant_card
+mode: default
+content:
+  field_image:
+    type: entity_reference_entity_view
+    weight: 1
+    label: hidden
+    settings:
+      view_mode: moyen
+      link: false
+    third_party_settings: {  }
+    region: content
+  field_lien:
+    weight: 3
+    label: hidden
+    settings:
+      trim_length: 80
+      url_only: true
+      url_plain: true
+      rel: '0'
+      target: '0'
+    third_party_settings: {  }
+    type: link
+    region: content
+  field_texte_long_principal:
+    weight: 2
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    type: text_default
+    region: content
+  field_texte_principal:
+    weight: 0
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    type: string
+    region: content
+hidden: {  }

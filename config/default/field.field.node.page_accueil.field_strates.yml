@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.storage.node.field_strates
     - node.type.page_accueil
+    - paragraphs.paragraphs_type.strate_cards
     - paragraphs.paragraphs_type.strate_couleur_texte
   module:
     - entity_reference_revisions
@@ -24,8 +25,18 @@ settings:
     negate: 0
     target_bundles:
       strate_couleur_texte: strate_couleur_texte
+      strate_cards: strate_cards
     target_bundles_drag_drop:
       strate_couleur_texte:
         enabled: true
-        weight: 2
+        weight: -9
+      strate_cards:
+        enabled: true
+        weight: -8
+      composant_card:
+        weight: -7
+        enabled: false
+      composant_texte:
+        weight: -6
+        enabled: false
 field_type: entity_reference_revisions

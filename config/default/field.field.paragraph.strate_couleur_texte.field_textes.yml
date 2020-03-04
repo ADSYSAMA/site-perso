@@ -1,0 +1,34 @@
+uuid: bd312888-7c73-4e1b-aea0-1b1db69d398a
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_textes
+    - paragraphs.paragraphs_type.composant_texte
+    - paragraphs.paragraphs_type.strate_couleur_texte
+  module:
+    - entity_reference_revisions
+id: paragraph.strate_couleur_texte.field_textes
+field_name: field_textes
+entity_type: paragraph
+bundle: strate_couleur_texte
+label: Texte(s)
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    negate: 0
+    target_bundles:
+      composant_texte: composant_texte
+    target_bundles_drag_drop:
+      composant_texte:
+        enabled: true
+        weight: 3
+      strate_couleur_texte:
+        weight: 4
+        enabled: false
+field_type: entity_reference_revisions

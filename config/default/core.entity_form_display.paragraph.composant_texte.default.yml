@@ -1,0 +1,46 @@
+uuid: b9faf543-b6c1-429b-b870-7e55332fa4bc
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.composant_texte.field_alignement_du_texte
+    - field.field.paragraph.composant_texte.field_couleur_du_texte
+    - field.field.paragraph.composant_texte.field_taille_de_police
+    - field.field.paragraph.composant_texte.field_texte_principal
+    - paragraphs.paragraphs_type.composant_texte
+  module:
+    - color_field
+id: paragraph.composant_texte.default
+targetEntityType: paragraph
+bundle: composant_texte
+mode: default
+content:
+  field_alignement_du_texte:
+    weight: 3
+    settings: {  }
+    third_party_settings: {  }
+    type: options_select
+    region: content
+  field_couleur_du_texte:
+    weight: 2
+    settings: {  }
+    third_party_settings: {  }
+    type: color_field_widget_html5
+    region: content
+  field_taille_de_police:
+    weight: 1
+    settings: {  }
+    third_party_settings: {  }
+    type: options_select
+    region: content
+  field_texte_principal:
+    weight: 0
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+    type: string_textfield
+    region: content
+hidden:
+  created: true
+  status: true

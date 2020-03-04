@@ -1,0 +1,10 @@
+uuid: e70f55af-4a0d-4f11-9dc9-be14fab57962
+langcode: fr
+status: true
+dependencies: {  }
+id: composant_texte
+label: 'Composant texte'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

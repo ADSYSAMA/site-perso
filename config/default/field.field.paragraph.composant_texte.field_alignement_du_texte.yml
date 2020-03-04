@@ -1,0 +1,21 @@
+uuid: c0bd8a1e-5b92-434b-be8e-62de25e95d47
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_alignement_du_texte
+    - paragraphs.paragraphs_type.composant_texte
+  module:
+    - options
+id: paragraph.composant_texte.field_alignement_du_texte
+field_name: field_alignement_du_texte
+entity_type: paragraph
+bundle: composant_texte
+label: "Alignement du texte\t"
+description: ''
+required: true
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: list_string
