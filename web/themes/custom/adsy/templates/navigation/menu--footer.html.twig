@@ -1,0 +1,11 @@
+<footer class='container py-5'>
+    <div class='row justify-content-center'>
+        <div class='col-6 text-center'>
+            <ul class='list-unstyled text-small border-top pt-4'>
+                {% for item in items %}
+                    <li><a class='text-muted' href='{{ item.url }}'>{{ item.title }}</a></li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+</footer>
