@@ -2,11 +2,13 @@ global-styling:
   css:
     theme:
       css/style.css: {}
+      //unpkg.com/swiper/css/swiper.min.css: { type: external, minified: true }
 
 global-scripts:
   version: 1.x
   js:
     js/main.js: {}
+    //unpkg.com/swiper/js/swiper.min.js: { type: external, minified: true }
   dependencies:
     - core/jquery
     - core/drupal
