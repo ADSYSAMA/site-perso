@@ -10,7 +10,7 @@
  *
  * General utility variables:
  * - base_path: The base URL path of the Drupal installation. Will usually be
- *   "/" unless you have installed Drupal in a sub-directory.
+ *   '/' unless you have installed Drupal in a sub-directory.
  * - is_front: A flag indicating if the current page is the front page.
  * - logged_in: A flag indicating if the user is registered and signed in.
  * - is_admin: A flag indicating if the user has permission to access
@@ -42,21 +42,21 @@
  * @see html.html.twig
  */
 #}
-<header class="navbar-expand-lg">
+<header class='navbar-expand-lg'>
     {{ page.header }}
     {% if page.nav_branding or page.nav_main or page.nav_additional %}
-        <nav class="{{ nav_classes }}">
-            <div class="{{ b4_top_container }}">
-                <div class="navbar-brand">
+        <nav class='{{ nav_classes }}'>
+            <div class='{{ b4_top_container }}'>
+                <div class='navbar-brand'>
                     {{ page.nav_branding }}
                 </div>
-                <button class="navbar-toggler" type="button" data-toggle="collapse"
-                        data-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
-                        aria-expanded="false" aria-label="Toggle navigation">
-                    <span class="navbar-toggler-icon"></span>
+                <button class='navbar-toggler' type='button' data-toggle='collapse'
+                        data-target='#navbarSupportedContent' aria-controls='navbarSupportedContent'
+                        aria-expanded='false' aria-label='Toggle navigation'>
+                    <span class='navbar-toggler-icon'></span>
                 </button>
-                <div class="collapse navbar-collapse" id="navbarSupportedContent">
-                    <div class="navbar-nav d-flex mr-auto">
+                <div class='collapse navbar-collapse' id='navbarSupportedContent'>
+                    <div class='navbar-nav d-flex mr-auto'>
                         {{ page.nav_main }}
                     </div>
                     {{ page.nav_additional }}
@@ -66,13 +66,13 @@
     {% endif %}
 </header>
 
-<main role="main">
+<main role='main'>
     {{ page.content }}
 </main>
 
 {% if page.footer %}
-    <footer class="mt-auto {{ footer_classes }}">
-        <div class="{{ b4_top_container }}">
+    <footer class='mt-auto {{ footer_classes }}'>
+        <div class='{{ b4_top_container }}'>
             {{ page.footer }}
         </div>
     </footer>
