@@ -3,6 +3,8 @@ langcode: fr
 status: true
 dependencies:
   config:
+    - field.field.paragraph.strate_swiper.field_bulletpoints
+    - field.field.paragraph.strate_swiper.field_navigation
     - field.field.paragraph.strate_swiper.field_swiper_element
     - paragraphs.paragraphs_type.strate_swiper
   module:
@@ -12,10 +14,30 @@ targetEntityType: paragraph
 bundle: strate_swiper
 mode: default
 content:
+  field_bulletpoints:
+    weight: 1
+    label: hidden
+    settings:
+      format: boolean
+      format_custom_true: ''
+      format_custom_false: ''
+    third_party_settings: {  }
+    type: boolean
+    region: content
+  field_navigation:
+    weight: 2
+    label: hidden
+    settings:
+      format: boolean
+      format_custom_true: ''
+      format_custom_false: ''
+    third_party_settings: {  }
+    type: boolean
+    region: content
   field_swiper_element:
     type: entity_reference_revisions_entity_view
     weight: 0
-    label: above
+    label: hidden
     settings:
       view_mode: default
       link: ''

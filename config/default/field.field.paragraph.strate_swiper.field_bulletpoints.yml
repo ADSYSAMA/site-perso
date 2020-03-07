@@ -1,0 +1,23 @@
+uuid: 3a896a05-3b60-407e-b7c1-d5d2b146bde0
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_bulletpoints
+    - paragraphs.paragraphs_type.strate_swiper
+id: paragraph.strate_swiper.field_bulletpoints
+field_name: field_bulletpoints
+entity_type: paragraph
+bundle: strate_swiper
+label: 'Ajout des bulletpoints'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Activé
+  off_label: Désactivé
+field_type: boolean

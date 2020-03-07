@@ -1,0 +1,23 @@
+uuid: 4b0e86c5-5256-4c9e-be04-34e82a00d488
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_navigation
+    - paragraphs.paragraphs_type.strate_swiper
+id: paragraph.strate_swiper.field_navigation
+field_name: field_navigation
+entity_type: paragraph
+bundle: strate_swiper
+label: 'Ajout des flèches de navigation'
+description: ''
+required: false
+translatable: false
+default_value:
+  -
+    value: 0
+default_value_callback: ''
+settings:
+  on_label: Activé
+  off_label: Désactivé
+field_type: boolean
