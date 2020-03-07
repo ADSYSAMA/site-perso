@@ -1,0 +1,29 @@
+uuid: ba2068fb-c950-4447-9f47-1838a200a049
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.strate_swiper.field_swiper_element
+    - paragraphs.paragraphs_type.strate_swiper
+  module:
+    - paragraphs
+id: paragraph.strate_swiper.default
+targetEntityType: paragraph
+bundle: strate_swiper
+mode: default
+content:
+  field_swiper_element:
+    type: entity_reference_paragraphs
+    weight: 0
+    settings:
+      title: Paragraph
+      title_plural: Paragraphs
+      edit_mode: open
+      add_mode: dropdown
+      form_display_mode: default
+      default_paragraph_type: ''
+    third_party_settings: {  }
+    region: content
+hidden:
+  created: true
+  status: true

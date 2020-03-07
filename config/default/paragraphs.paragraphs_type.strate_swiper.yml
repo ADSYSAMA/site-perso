@@ -1,0 +1,10 @@
+uuid: 0a72495b-4995-469c-88b1-73fa2a03a512
+langcode: fr
+status: true
+dependencies: {  }
+id: strate_swiper
+label: 'Strate swiper'
+icon_uuid: null
+icon_default: null
+description: ''
+behavior_plugins: {  }

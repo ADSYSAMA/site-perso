@@ -7,6 +7,7 @@ dependencies:
     - node.type.page_accueil
     - paragraphs.paragraphs_type.strate_cards
     - paragraphs.paragraphs_type.strate_couleur_texte
+    - paragraphs.paragraphs_type.strate_swiper
   module:
     - entity_reference_revisions
 id: node.page_accueil.field_strates
@@ -26,17 +27,24 @@ settings:
     target_bundles:
       strate_couleur_texte: strate_couleur_texte
       strate_cards: strate_cards
+      strate_swiper: strate_swiper
     target_bundles_drag_drop:
       strate_couleur_texte:
         enabled: true
-        weight: -9
+        weight: -13
       strate_cards:
         enabled: true
-        weight: -8
+        weight: -12
+      strate_swiper:
+        enabled: true
+        weight: -11
       composant_card:
-        weight: -7
+        weight: -10
         enabled: false
       composant_texte:
-        weight: -6
+        weight: -9
+        enabled: false
+      composer_swiper:
+        weight: -8
         enabled: false
 field_type: entity_reference_revisions

@@ -1,0 +1,21 @@
+uuid: 039bd6fb-ae5d-4119-81e1-ba5baca2e0d0
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_texte_long_principal
+    - paragraphs.paragraphs_type.composer_swiper
+  module:
+    - text
+id: paragraph.composer_swiper.field_texte_long_principal
+field_name: field_texte_long_principal
+entity_type: paragraph
+bundle: composer_swiper
+label: Texte
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

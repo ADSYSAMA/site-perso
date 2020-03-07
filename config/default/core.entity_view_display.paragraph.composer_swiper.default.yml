@@ -1,0 +1,41 @@
+uuid: 2bb9b104-4279-42c5-974c-3e3f493bdc56
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.paragraph.composer_swiper.field_image
+    - field.field.paragraph.composer_swiper.field_texte_long_principal
+    - field.field.paragraph.composer_swiper.field_texte_principal
+    - paragraphs.paragraphs_type.composer_swiper
+  module:
+    - text
+id: paragraph.composer_swiper.default
+targetEntityType: paragraph
+bundle: composer_swiper
+mode: default
+content:
+  field_image:
+    weight: 2
+    label: hidden
+    settings:
+      view_mode: moyen
+      link: false
+    third_party_settings: {  }
+    type: entity_reference_entity_view
+    region: content
+  field_texte_long_principal:
+    weight: 1
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    type: text_default
+    region: content
+  field_texte_principal:
+    weight: 0
+    label: hidden
+    settings:
+      link_to_entity: false
+    third_party_settings: {  }
+    type: string
+    region: content
+hidden: {  }

@@ -1,0 +1,28 @@
+uuid: d6e69f50-8e9a-4d1b-9851-a39734494726
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_image
+    - media.type.image
+    - paragraphs.paragraphs_type.composer_swiper
+id: paragraph.composer_swiper.field_image
+field_name: field_image
+entity_type: paragraph
+bundle: composer_swiper
+label: Image
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:media'
+  handler_settings:
+    target_bundles:
+      image: image
+    sort:
+      field: _none
+    auto_create: false
+    auto_create_bundle: ''
+field_type: entity_reference
