@@ -8,10 +8,9 @@ global-scripts:
   version: 1.x
   js:
     js/main.js: {}
-    //code.jquery.com/jquery-3.4.1.min.js: { type: external, minified: true }
     //unpkg.com/swiper/js/swiper.min.js: { type: external, minified: true }
   dependencies:
-    - core/drupal
-    - core/drupalSettings
     - core/jquery
     - core/jquery.once
+    - core/drupal
+    - core/drupalSettings

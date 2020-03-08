@@ -4,10 +4,10 @@
             <div class='swiper-wrapper'>
                 {{ content.field_swiper_element }}
             </div>
-            {% if '1' in content.field_bulletpoints %}
+            {% if '1' in content.field_bulletpoints.0 %}
                 <div class='swiper-pagination'></div>
             {% endif %}
-            {% if '1' in content.field_navigation %}
+            {% if '1' in content.field_navigation.0 %}
                 <div class='swiper-button-next swiper-button-next-{{ paragraph.id() }}'></div>
                 <div class='swiper-button-prev swiper-button-prev-{{ paragraph.id() }}'></div>
             {% endif %}
