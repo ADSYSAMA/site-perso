@@ -1,0 +1,15 @@
+uuid: 1d57c3b2-7e34-4029-b8f7-501429f06253
+langcode: fr
+status: true
+dependencies: {  }
+name: 150x150
+label: 150x150
+effects:
+  e825ac57-fb4e-4f99-b39b-9910851ebaba:
+    uuid: e825ac57-fb4e-4f99-b39b-9910851ebaba
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 150
+      height: 150
+      anchor: center-center

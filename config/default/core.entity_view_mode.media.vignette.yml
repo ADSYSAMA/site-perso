@@ -1,0 +1,10 @@
+uuid: 798d2251-17bd-49c7-a73f-53740d0adab3
+langcode: fr
+status: true
+dependencies:
+  module:
+    - media
+id: media.vignette
+label: Vignette
+targetEntityType: media
+cache: true

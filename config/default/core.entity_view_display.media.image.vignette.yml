@@ -1,0 +1,33 @@
+uuid: 5d0cc96d-ee05-4126-9d26-b6ac1490e9ee
+langcode: fr
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.media.vignette
+    - field.field.media.image.field_media_image
+    - image.style.thumbnail
+    - media.type.image
+  module:
+    - image
+_core:
+  default_config_hash: B1a2aBHmUulUZN6HrxITEH1tSResuVjXMBEv1lUBtOo
+id: media.image.vignette
+targetEntityType: media
+bundle: image
+mode: vignette
+content:
+  field_media_image:
+    label: visually_hidden
+    settings:
+      image_style: thumbnail
+      image_link: ''
+    third_party_settings: {  }
+    type: image
+    weight: 1
+    region: content
+hidden:
+  created: true
+  langcode: true
+  name: true
+  thumbnail: true
+  uid: true
