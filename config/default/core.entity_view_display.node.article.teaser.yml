@@ -1,0 +1,25 @@
+uuid: da044ba9-8551-4564-8f60-de8724c17465
+langcode: fr
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.article.field_contenu
+    - field.field.node.article.field_image
+    - node.type.article
+  module:
+    - user
+id: node.article.teaser
+targetEntityType: node
+bundle: article
+mode: teaser
+content:
+  links:
+    weight: 100
+    settings: {  }
+    third_party_settings: {  }
+    region: content
+hidden:
+  field_contenu: true
+  field_image: true
+  langcode: true
