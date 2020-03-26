@@ -4,3 +4,11 @@
  * @file
  * adsy theme file.
  */
+
+
+/**
+ * Implements hook_theme_suggestions_HOOK_alter() for form templates.
+ */
+function adsy_theme_suggestions_form_alter(array &$suggestions, array $variables) {
+    $suggestions[] = sprintf('form__%s', $variables['element']['#form_id']);
+}
