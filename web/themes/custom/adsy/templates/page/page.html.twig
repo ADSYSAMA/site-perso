@@ -67,7 +67,9 @@
 </header>
 
 <main role='main'>
+    {% block before_content %}{% endblock %}
     {{ page.content }}
+    {% block after_content %}{% endblock %}
 </main>
 
 {% if page.footer %}

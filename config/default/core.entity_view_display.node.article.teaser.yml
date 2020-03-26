@@ -8,18 +8,30 @@ dependencies:
     - field.field.node.article.field_image
     - node.type.article
   module:
+    - text
     - user
 id: node.article.teaser
 targetEntityType: node
 bundle: article
 mode: teaser
 content:
-  links:
-    weight: 100
-    settings: {  }
-    third_party_settings: {  }
+  field_contenu:
+    type: text_trimmed
+    weight: 1
     region: content
+    label: hidden
+    settings:
+      trim_length: 700
+    third_party_settings: {  }
+  field_image:
+    type: entity_reference_entity_view
+    weight: 0
+    region: content
+    label: hidden
+    settings:
+      link: true
+      view_mode: default
+    third_party_settings: {  }
 hidden:
-  field_contenu: true
-  field_image: true
   langcode: true
+  links: true
