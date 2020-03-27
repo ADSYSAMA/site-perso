@@ -1,0 +1,6 @@
+<h3 class='text-center border-top py-4'>{{ 'Mes articles'|t }}</h3>
+<div class='row container'>
+    {% for row in rows %}
+        {{- row.content -}}
+    {% endfor %}
+</div>

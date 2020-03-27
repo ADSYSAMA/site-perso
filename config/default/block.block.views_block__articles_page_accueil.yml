@@ -1,0 +1,32 @@
+uuid: 35a1da04-075b-4c00-bbbd-045b7891b051
+langcode: fr
+status: true
+dependencies:
+  config:
+    - views.view.articles
+  module:
+    - node
+    - views
+  theme:
+    - adsy
+id: views_block__articles_page_accueil
+theme: adsy
+region: content
+weight: 0
+provider: null
+plugin: 'views_block:articles-page_accueil'
+settings:
+  id: 'views_block:articles-page_accueil'
+  label: ''
+  provider: views
+  label_display: '0'
+  views_label: ''
+  items_per_page: none
+visibility:
+  node_type:
+    id: node_type
+    bundles:
+      page_accueil: page_accueil
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'

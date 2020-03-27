@@ -1,0 +1,10 @@
+uuid: 1c029675-48fa-4c85-b736-96764691a646
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+id: node.teaser_small
+label: 'Teaser small'
+targetEntityType: node
+cache: true
