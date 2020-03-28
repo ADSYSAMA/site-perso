@@ -1,5 +1,6 @@
 <div class='strate-swiper d-flex align-items-lg-center my-4' id='{{ paragraph.id() }}'>
     <div class='container'>
+      <h3 class='text-center border-top py-4'>{{ content.field_texte_principal }}</h3>
         <div class='swiper-container swiper-{{ paragraph.id() }}'>
             <div class='swiper-wrapper'>
                 {{ content.field_swiper_element }}
@@ -12,5 +13,5 @@
                 <div class='swiper-button-prev swiper-button-prev-{{ paragraph.id() }}'></div>
             {% endif %}
         </div>
-    </div>
+    </div>s
 </div>

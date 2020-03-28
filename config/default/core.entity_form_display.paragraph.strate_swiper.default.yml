@@ -6,6 +6,7 @@ dependencies:
     - field.field.paragraph.strate_swiper.field_bulletpoints
     - field.field.paragraph.strate_swiper.field_navigation
     - field.field.paragraph.strate_swiper.field_swiper_element
+    - field.field.paragraph.strate_swiper.field_texte_principal
     - paragraphs.paragraphs_type.strate_swiper
   module:
     - paragraphs
@@ -15,14 +16,14 @@ bundle: strate_swiper
 mode: default
 content:
   field_bulletpoints:
-    weight: 1
+    weight: 2
     settings:
       display_label: true
     third_party_settings: {  }
     type: boolean_checkbox
     region: content
   field_navigation:
-    weight: 0
+    weight: 1
     settings:
       display_label: true
     third_party_settings: {  }
@@ -30,7 +31,7 @@ content:
     region: content
   field_swiper_element:
     type: entity_reference_paragraphs
-    weight: 2
+    weight: 3
     settings:
       title: Paragraph
       title_plural: Paragraphs
@@ -39,6 +40,14 @@ content:
       form_display_mode: default
       default_paragraph_type: composer_swiper
     third_party_settings: {  }
+    region: content
+  field_texte_principal:
+    weight: 0
+    settings:
+      size: 60
+      placeholder: ''
+    third_party_settings: {  }
+    type: string_textfield
     region: content
 hidden:
   created: true
