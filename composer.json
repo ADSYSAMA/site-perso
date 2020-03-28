@@ -31,6 +31,9 @@
         "drush/drush": "^10.2"
     },
     "require-dev": {
+        "drupal/coder": "^8.3",
+        "phpmd/phpmd": "^2.8",
+        "dealerdirect/phpcodesniffer-composer-installer": "^0.6.2"
     },
     "conflict": {
         "drupal/drupal": "*"
