@@ -1,0 +1,28 @@
+version: '3.7'
+services:
+  php:
+    image: drupal:8.8.6-apache
+    volumes:
+      - ./:/var/www/html
+      - ./docker/php/vhost.conf:/etc/apache2/sites-available/000-default.conf
+      - ./docker/php/apache.conf:/etc/apache2/conf-available/z-app.conf
+    ports:
+      - "8000:80"
+    depends_on:
+      - mysql
+
+  mysql:
+    image: mysql:5.7
+    environment:
+      MYSQL_ROOT_PASSWORD: root
+      MYSQL_USER: root
+      MYSQL_PASSWORD: root
+      MYSQL_DATABASE: site_perso
+    volumes:
+      - ./docker/mysql/site_perso.sql:/site_perso.sql
+      - my-datavolume:/var/lib/mysql
+    ports:
+      - "3306:3306"
+
+volumes:
+  my-datavolume:
