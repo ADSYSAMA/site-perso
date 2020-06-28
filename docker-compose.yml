@@ -14,10 +14,10 @@ services:
   mysql:
     image: mysql:5.7
     environment:
-      MYSQL_ROOT_PASSWORD: root
-      MYSQL_USER: root
-      MYSQL_PASSWORD: root
-      MYSQL_DATABASE: site_perso
+      MYSQL_ROOT_PASSWORD: $${MYSQL_ROOT_PASSWORD}
+      MYSQL_USER: $${MYSQL_USER}
+      MYSQL_PASSWORD: $${MYSQL_PASSWORD}
+      MYSQL_DATABASE: $${MYSQL_DATABASE}
     volumes:
       - ./docker/mysql/site_perso.sql:/site_perso.sql
       - my-datavolume:/var/lib/mysql
