@@ -10,6 +10,7 @@
 
 # Ignore .env files as they are personal
 .env
+docker-compose.override.yml
 
 # Ignore paths that may contain temporary files
 /web/sites/*/translations

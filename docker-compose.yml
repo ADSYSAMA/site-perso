@@ -10,19 +10,3 @@ services:
       - "8000:80"
     depends_on:
       - mysql
-
-  mysql:
-    image: mysql:5.7
-    environment:
-      MYSQL_ROOT_PASSWORD: $${MYSQL_ROOT_PASSWORD}
-      MYSQL_USER: $${MYSQL_USER}
-      MYSQL_PASSWORD: $${MYSQL_PASSWORD}
-      MYSQL_DATABASE: $${MYSQL_DATABASE}
-    volumes:
-      - ./docker/mysql/site_perso.sql:/site_perso.sql
-      - my-datavolume:/var/lib/mysql
-    ports:
-      - "3306:3306"
-
-volumes:
-  my-datavolume:
