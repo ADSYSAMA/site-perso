@@ -1,5 +1,13 @@
 version: '3.7'
 services:
+
+  php:
+    build:
+      args:
+        - DRUPAL_VERSION=8.8.6
+    ports:
+      - "8000:80"
+
   mysql:
     image: mysql:5.7
     environment:

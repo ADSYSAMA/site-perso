@@ -4,13 +4,9 @@ services:
     build:
       context: ./docker/php
       target: client_php
-      args:
-        - DRUPAL_VERSION=8.8.6
     volumes:
       - ./:/var/www/html
       - ./docker/php/vhost.conf:/etc/apache2/sites-available/000-default.conf
       - ./docker/php/apache.conf:/etc/apache2/conf-available/z-app.conf
-    ports:
-      - "8000:80"
     depends_on:
       - mysql
