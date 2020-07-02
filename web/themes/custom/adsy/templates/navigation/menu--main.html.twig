@@ -1,14 +1,5 @@
 {% import _self as menus %}
 
-<div class='row my-2 mx-0'>
-    <a href='{{ url('<front>') }}' class='col-lg-1 offset-lg-2'>
-        <img src='{{ directory }}/img/logo_adsy.png' class='img-fluid rounded-circle'>
-    </a>
-    <div class='col-lg-3'>
-        <h2 class='font-weight-bold'>{{ 'Adsy'|t }}</h2>
-        <h5>{{ 'Freelance spécialiste Drupal'|t }}</h5>
-    </div>
-</div>
 {{ menus.menu_links(items, attributes, 0) }}
 
 {% macro menu_links(items, attributes, menu_level) %}
@@ -25,7 +16,7 @@
             {%
                 set classes_link = [
                 'nav-link',
-                item.is_expanded ? 'dropdown-toggle',
+                item.is_expanded ? 'drdopdown-toggle',
                 item.is_collapsed ? 'dropdown-toggle',
                 item.in_active_trail ? 'active',
             ]

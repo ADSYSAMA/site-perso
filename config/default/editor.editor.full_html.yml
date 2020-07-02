@@ -50,7 +50,6 @@ settings:
           items:
             - ShowBlocks
             - Source
-            - CodeSnippet
   plugins:
     language:
       language_list: un
