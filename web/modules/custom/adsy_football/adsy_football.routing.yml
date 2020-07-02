@@ -1,0 +1,7 @@
+adsy_football.get_football_data:
+  path: '/admin/structure/get_football_data'
+  defaults:
+    _form: '\Drupal\adsy_football\Form\GetFootballData'
+    _title: 'GetFootballData'
+  requirements:
+    _access: 'TRUE'
