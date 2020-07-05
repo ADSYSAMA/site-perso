@@ -12,5 +12,5 @@ php-cs:
   image: drupal:8.9.1-apache
   stage: tests
   script:
-#    - vendor/bin/phpcs --standard=Drupal  --standard=DrupalPractice --extensions=php,module,css web/modules/custom
-#    - vendor/bin/phpcs --standard=Drupal  --standard=DrupalPractice --extensions=php,theme web/themes/custom
+    - echo "vendor/bin/phpcs --standard=Drupal  --standard=DrupalPractice --extensions=php,module,css web/modules/custom"
+    - echo "vendor/bin/phpcs --standard=Drupal  --standard=DrupalPractice --extensions=php,theme web/themes/custom"
