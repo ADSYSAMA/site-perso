@@ -1,17 +1,10 @@
 stages:
-  - build
   - tests
-
-build-composer:
-  image: composer
-  stage: build
-  script:
-    - composer install --prefer-dist --no-progress --no-suggest --ignore-platform-reqs
 
 php-cs:
   image: drupal:8.9.1-apache
   stage: tests
   script:
-    - ls
+    - composer install --dev
     - vendor/bin/phpcs --standard=Drupal  --standard=DrupalPractice --extensions=php,module,css web/modules/custom
     - vendor/bin/phpcs --standard=Drupal  --standard=DrupalPractice --extensions=php,theme web/themes/custom
