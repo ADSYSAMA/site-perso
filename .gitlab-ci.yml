@@ -1,13 +1,16 @@
 stages:
+  - build
   - tests
+
+build-composer:
+  image: composer
+  stage: build
+  script:
+    - composer install --prefer-dist --no-progress --no-suggest --ignore-platform-reqs
 
 php-cs:
   image: drupal:8.9.1-apache
   stage: tests
   script:
-    - apt update
-    - apt install git-all
-    - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
-    - composer install --prefer-dist --no-progress --no-suggest --ignore-platform-reqs
-    - vendor/bin/phpcs --standard=Drupal  --standard=DrupalPractice --extensions=php,module,css web/modules/custom
-    - vendor/bin/phpcs --standard=Drupal  --standard=DrupalPractice --extensions=php,theme web/themes/custom
+#    - vendor/bin/phpcs --standard=Drupal  --standard=DrupalPractice --extensions=php,module,css web/modules/custom
+#    - vendor/bin/phpcs --standard=Drupal  --standard=DrupalPractice --extensions=php,theme web/themes/custom
