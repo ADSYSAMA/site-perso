@@ -6,7 +6,7 @@ php-cs:
   stage: tests
   script:
     - apt update
-    - apt install git
+    - apt install git-all
     - curl -sS https://getcomposer.org/installer | php -- --install-dir=/usr/local/bin --filename=composer
     - composer install --prefer-dist --no-progress --no-suggest --ignore-platform-reqs
     - vendor/bin/phpcs --standard=Drupal  --standard=DrupalPractice --extensions=php,module,css web/modules/custom
