@@ -3,7 +3,7 @@ stages:
 
 php-cs:
   stage: tests
+  image: drupal:8.9.1-apache
   script:
     - vendor/bin/phpcs --standard=Drupal  --standard=DrupalPractice --extensions=php,module,css web/modules/custom
     - vendor/bin/phpcs --standard=Drupal  --standard=DrupalPractice --extensions=php,theme web/themes/custom
-
