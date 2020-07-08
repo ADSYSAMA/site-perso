@@ -1,55 +1,64 @@
 body {
-    font-family: 'Lato', sans-serif;
+  font-family: 'Lato', sans-serif;
 }
 
 h1 {
-    font-weight: 600;
-    text-transform: uppercase;
-    font-size: 60px;
-    margin: 30px 0 ;
+  font-weight: 600;
+  text-transform: uppercase;
+  font-size: 60px;
+  margin: 30px 0 ;
 }
 
 h2 {
-    font-size: 34px;
-    text-transform: uppercase;
+  font-size: 34px;
+  text-transform: uppercase;
 }
 
 img {
-    height: auto;
-    width: auto;
+  height: auto;
+  width: auto;
 }
 
 .strate-couleur-texte {
-    min-height: 500px;
+  min-height: 500px;
 }
 
 .strate-cards .col-12 {
-    min-height: 300px;
+  min-height: 300px;
 }
 
 .swiper-container {
-    width: 100%;
-    height: 100%;
+  width: 100%;
+  height: 100%;
 }
 
 .swiper-slide {
-    text-align: center;
-    font-size: 18px;
-    height: unset !important;
-    display: -webkit-box;
-    display: -ms-flexbox;
-    display: -webkit-flex;
-    display: flex;
-    -webkit-box-pack: center;
-    -ms-flex-pack: center;
-    -webkit-justify-content: center;
-    justify-content: center;
-    -webkit-box-align: center;
-    -ms-flex-align: center;
-    -webkit-align-items: center;
-    align-items: center;
+  text-align: center;
+  font-size: 18px;
+  height: unset !important;
+  display: -webkit-box;
+  display: -ms-flexbox;
+  display: -webkit-flex;
+  display: flex;
+  -webkit-box-pack: center;
+  -ms-flex-pack: center;
+  -webkit-justify-content: center;
+  justify-content: center;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  -webkit-align-items: center;
+  align-items: center;
 }
 
 .border-primary {
-    border-color: #dee2e6 !important;
+  border-color: #dee2e6 !important;
+}
+
+header .navbar {
+  border-top: 1px dashed blueviolet;
+  border-bottom: 1px dashed blueviolet;
+}
+
+.navbar a:hover {
+  color: turquoise;
 }
