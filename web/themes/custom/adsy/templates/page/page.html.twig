@@ -9,39 +9,50 @@
 </div>
 
 <header class='navbar-expand-lg'>
-    {{ page.header }}
-    {% if page.nav_branding or page.nav_main or page.nav_additional %}
-        <nav class='{{ nav_classes }}'>
-            <div class='{{ b4_top_container }}'>region.html.twig
-                <div class='navbar-brand'>
-                    {{ page.nav_branding }}
-                </div>
-                <button class='navbar-toggler' type='button' data-toggle='collapse'
-                        data-target='#navbarSupportedContent' aria-controls='navbarSupportedContent'
-                        aria-expanded='false' aria-label='Toggle navigation'>
-                    <span class='navbar-toggler-icon'></span>
-                </button>
-                <div class='collapse navbar-collapse' id='navbarSupportedContent'>
-                    <div class='navbar-nav d-flex mr-auto'>
-                        {{ page.nav_main }}
-                    </div>
-                    {{ page.nav_additional }}
-                </div>
-            </div>
-        </nav>
-    {% endif %}
+  {{ page.header }}
+  {% if page.nav_branding or page.nav_main or page.nav_additional %}
+    <nav class='{{ nav_classes }}'>
+      <div class='{{ b4_top_container }}'>region.html.twig
+        <div class='navbar-brand'>
+          {{ page.nav_branding }}
+        </div>
+        <button class='navbar-toggler' type='button' data-toggle='collapse'
+                data-target='#navbarSupportedContent' aria-controls='navbarSupportedContent'
+                aria-expanded='false' aria-label='Toggle navigation'>
+          <span class='navbar-toggler-icon'></span>
+        </button>
+        <div class='collapse navbar-collapse' id='navbarSupportedContent'>
+          <div class='navbar-nav d-flex mr-auto'>
+            {{ page.nav_main }}
+          </div>
+          {{ page.nav_additional }}
+        </div>
+      </div>
+    </nav>
+  {% endif %}
 </header>
 
 <main role='main' class='{% block page_class %}{% endblock %}'>
-    {% block before_content %}{% endblock %}
-    {{ page.content }}
-    {% block after_content %}{% endblock %}
+  {% block before_content %}{% endblock %}
+  {{ page.content }}
+  {% block after_content %}{% endblock %}
+  {% if page.sidebar_first %}
+    <aside class="layout-sidebar-first" role="complementary">
+      {{ page.sidebar_first }}
+    </aside>
+  {% endif %}
+
+  {% if page.sidebar_second %}
+    <aside class="layout-sidebar-second" role="complementary">
+      {{ page.sidebar_second }}
+    </aside>
+  {% endif %}
 </main>
 
 {% if page.footer %}
-    <footer class='mt-auto {{ footer_classes }}'>
-        <div class='{{ b4_top_container }}'>
-            {{ page.footer }}
-        </div>
-    </footer>
+  <footer class='mt-auto {{ footer_classes }}'>
+    <div class='{{ b4_top_container }}'>
+      {{ page.footer }}
+    </div>
+  </footer>
 {% endif %}

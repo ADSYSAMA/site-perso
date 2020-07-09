@@ -1,0 +1,19 @@
+uuid: a18b6b99-42f7-4d38-814c-a88234d4f907
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.paragraph.field_texte_principal
+    - paragraphs.paragraphs_type.composant_portefolio
+id: paragraph.composant_portefolio.field_texte_principal
+field_name: field_texte_principal
+entity_type: paragraph
+bundle: composant_portefolio
+label: 'Titre du site'
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: string

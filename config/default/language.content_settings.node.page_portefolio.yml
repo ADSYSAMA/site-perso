@@ -1,0 +1,11 @@
+uuid: 21337feb-dffb-45f3-8e9f-2c20d270f0d1
+langcode: fr
+status: true
+dependencies:
+  config:
+    - node.type.page_portefolio
+id: node.page_portefolio
+target_entity_type_id: node
+target_bundle: page_portefolio
+default_langcode: site_default
+language_alterable: false

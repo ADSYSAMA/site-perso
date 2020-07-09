@@ -1,0 +1,15 @@
+uuid: eb33a5ee-f80f-4008-9c48-59fcc7568488
+langcode: fr
+status: true
+dependencies: {  }
+name: 530x280
+label: 530x280
+effects:
+  c16ebb57-bb28-4b51-aaac-a885dc539333:
+    uuid: c16ebb57-bb28-4b51-aaac-a885dc539333
+    id: image_scale_and_crop
+    weight: 1
+    data:
+      width: 530
+      height: 280
+      anchor: center-center

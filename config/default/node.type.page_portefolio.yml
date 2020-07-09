@@ -1,0 +1,18 @@
+uuid: 1a85f152-5e39-4cff-af54-73721da0a901
+langcode: fr
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'Page Portfolio'
+type: page_portefolio
+description: ''
+help: ''
+new_revision: true
+preview_mode: 1
+display_submitted: true

@@ -1,0 +1,25 @@
+uuid: dcc56d12-db01-4040-a3ff-b80156ab5dab
+langcode: fr
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.page_portefolio.field_contenu
+    - field.field.node.page_portefolio.field_strates
+    - node.type.page_portefolio
+  module:
+    - user
+id: node.page_portefolio.teaser
+targetEntityType: node
+bundle: page_portefolio
+mode: teaser
+content:
+  links:
+    weight: 100
+    settings: {  }
+    third_party_settings: {  }
+    region: content
+hidden:
+  field_contenu: true
+  field_strates: true
+  langcode: true

@@ -1,0 +1,40 @@
+uuid: 1363593c-cf5e-4b6d-8db4-4604b3e26aa4
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.node.page_portefolio.field_contenu
+    - field.field.node.page_portefolio.field_strates
+    - node.type.page_portefolio
+  module:
+    - entity_reference_revisions
+    - text
+    - user
+id: node.page_portefolio.default
+targetEntityType: node
+bundle: page_portefolio
+mode: default
+content:
+  field_contenu:
+    weight: 101
+    label: above
+    settings: {  }
+    third_party_settings: {  }
+    type: text_default
+    region: content
+  field_strates:
+    weight: 102
+    label: above
+    settings:
+      view_mode: default
+      link: ''
+    third_party_settings: {  }
+    type: entity_reference_revisions_entity_view
+    region: content
+  links:
+    weight: 100
+    settings: {  }
+    third_party_settings: {  }
+    region: content
+hidden:
+  langcode: true

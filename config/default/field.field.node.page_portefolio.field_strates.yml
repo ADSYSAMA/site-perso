@@ -1,0 +1,49 @@
+uuid: e0147d2b-86f3-4a4f-a832-9ba4f7eb19db
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_strates
+    - node.type.page_portefolio
+    - paragraphs.paragraphs_type.composant_portefolio
+  module:
+    - entity_reference_revisions
+id: node.page_portefolio.field_strates
+field_name: field_strates
+entity_type: node
+bundle: page_portefolio
+label: 'Sites Portfolio'
+description: ''
+required: false
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings:
+  handler: 'default:paragraph'
+  handler_settings:
+    negate: 0
+    target_bundles:
+      composant_portefolio: composant_portefolio
+    target_bundles_drag_drop:
+      composant_card:
+        weight: 8
+        enabled: false
+      composant_portefolio:
+        enabled: true
+        weight: 9
+      composant_texte:
+        weight: 10
+        enabled: false
+      composer_swiper:
+        weight: 11
+        enabled: false
+      strate_cards:
+        weight: 12
+        enabled: false
+      strate_couleur_texte:
+        weight: 13
+        enabled: false
+      strate_swiper:
+        weight: 14
+        enabled: false
+field_type: entity_reference_revisions

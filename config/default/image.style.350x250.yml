@@ -1,0 +1,15 @@
+uuid: 5e6addf1-8e6d-4a2d-b225-a6966800f910
+langcode: fr
+status: true
+dependencies: {  }
+name: 350x250
+label: 350x250
+effects:
+  fd784849-67fa-4920-bbce-f773640ad526:
+    uuid: fd784849-67fa-4920-bbce-f773640ad526
+    id: image_scale
+    weight: 1
+    data:
+      width: 350
+      height: 250
+      upscale: true
