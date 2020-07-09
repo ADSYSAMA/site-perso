@@ -1,15 +1,15 @@
-uuid: ab2d01c3-ea9b-40f0-b298-1cb25b0e4347
+uuid: b12f37aa-330c-4999-b88a-4850923aaaf0
 langcode: fr
 status: true
 dependencies:
   module:
-    - node
-_core:
-  default_config_hash: 97tvtzGOa8_flb22CzSjgtm_YkiGMHvEBO-6q2K9V_U
+    - search_exclude
 id: node_search
 label: Contenu
 path: node
-weight: -10
-plugin: node_search
+weight: 0
+plugin: search_exclude_node_search
 configuration:
   rankings: {  }
+  excluded_bundles:
+    page_accueil: page_accueil

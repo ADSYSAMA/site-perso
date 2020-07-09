@@ -28,6 +28,7 @@
         "drupal/devel": "^2.1",
         "drupal/paragraphs": "^1.11",
         "drupal/pathauto": "^1.6",
+        "drupal/search_exclude": "^1.2",
         "drush/drush": "^10.2"
     },
     "require-dev": {

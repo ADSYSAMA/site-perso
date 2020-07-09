@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "cb0063adb4c3a7ed7c21d68bcfbf57f3",
+    "content-hash": "cb3a17d7a990f829f8f0aad34d0b043e",
     "packages": [
         {
             "name": "alchemy/zippy",
@@ -1937,6 +1937,9 @@
                         "status": "covered",
                         "message": "Covered by Drupal's security advisory policy"
                     }
+                },
+                "patches_applied": {
+                    "Fix notice on content edit screen after a cache rebuild": "https://www.drupal.org/files/issues/file_get_contents_warning_fix.patch"
                 }
             },
             "notification-url": "https://packages.drupal.org/8/downloads",
@@ -3052,6 +3055,54 @@
                 "source": "https://cgit.drupalcode.org/pathauto",
                 "issues": "https://www.drupal.org/project/issues/pathauto",
                 "documentation": "https://www.drupal.org/docs/8/modules/pathauto"
+            }
+        },
+        {
+            "name": "drupal/search_exclude",
+            "version": "1.2.0",
+            "source": {
+                "type": "git",
+                "url": "https://git.drupalcode.org/project/search_exclude.git",
+                "reference": "8.x-1.2"
+            },
+            "dist": {
+                "type": "zip",
+                "url": "https://ftp.drupal.org/files/projects/search_exclude-8.x-1.2.zip",
+                "reference": "8.x-1.2",
+                "shasum": "a329d35e3df24bc2640156d7dd9186381fb7d76a"
+            },
+            "require": {
+                "drupal/core": "^8"
+            },
+            "type": "drupal-module",
+            "extra": {
+                "drupal": {
+                    "version": "8.x-1.2",
+                    "datestamp": "1561242781",
+                    "security-coverage": {
+                        "status": "covered",
+                        "message": "Covered by Drupal's security advisory policy"
+                    }
+                }
+            },
+            "notification-url": "https://packages.drupal.org/8/downloads",
+            "license": [
+                "GPL-2.0-or-later"
+            ],
+            "authors": [
+                {
+                    "name": "DanielVeza",
+                    "homepage": "https://www.drupal.org/user/3362504"
+                },
+                {
+                    "name": "arshadcn",
+                    "homepage": "https://www.drupal.org/user/571032"
+                }
+            ],
+            "description": "Exclude content types from node search.",
+            "homepage": "https://www.drupal.org/project/search_exclude",
+            "support": {
+                "source": "https://git.drupalcode.org/project/search_exclude"
             }
         },
         {
