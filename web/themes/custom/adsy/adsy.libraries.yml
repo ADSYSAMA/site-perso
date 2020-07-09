@@ -2,6 +2,7 @@ global-styling:
   css:
     theme:
       css/style.css: {}
+      //stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css: { type: external, minified: true }
       //unpkg.com/swiper/swiper-bundle.min.css: { type: external, minified: true }
 
 global-scripts:

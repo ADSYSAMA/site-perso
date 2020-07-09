@@ -12,3 +12,15 @@
 function adsy_theme_suggestions_form_alter(array &$suggestions, array $variables) {
     $suggestions[] = sprintf('form__%s', $variables['element']['#form_id']);
 }
+
+function adsy_theme_suggestions_input_alter(&$suggestions, array $variables) {
+  $element = $variables['element'];
+  if (isset($element['#attributes']['data-twig-suggestion'])) {
+    $suggestion_suffix = str_replace(['-'], '_', $element['#attributes']['data-twig-suggestion']);
+    $suggestions[] = 'input__' . $element['#type'] . '__' . $suggestion_suffix;
+  }
+}
+
+function adsy_form_search_block_form_alter(&$form, \Drupal\Core\Form\FormStateInterface $form_state, $form_id) {
+  $form['actions']['submit']['#attributes']['data-twig-suggestion'] = 'search-bar';
+}
