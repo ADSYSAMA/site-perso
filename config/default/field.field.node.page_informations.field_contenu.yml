@@ -1,0 +1,21 @@
+uuid: a4c101c2-1897-429f-844f-d2d493b18b67
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_contenu
+    - node.type.page_informations
+  module:
+    - text
+id: node.page_informations.field_contenu
+field_name: field_contenu
+entity_type: node
+bundle: page_informations
+label: Contenu
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

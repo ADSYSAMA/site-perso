@@ -50,6 +50,8 @@ settings:
           items:
             - ShowBlocks
             - Source
+            - CodeSnippet
+            - DrupalFontAwesome
   plugins:
     language:
       language_list: un

@@ -1,0 +1,18 @@
+uuid: 6a79601c-7764-46eb-8a4e-9487c3ec6bd5
+langcode: fr
+status: true
+dependencies:
+  module:
+    - menu_ui
+third_party_settings:
+  menu_ui:
+    available_menus:
+      - main
+    parent: 'main:'
+name: 'Page d''informations'
+type: page_informations
+description: ''
+help: ''
+new_revision: true
+preview_mode: 1
+display_submitted: true

@@ -1,0 +1,23 @@
+uuid: 5e3e7dd6-254b-4607-a054-37b29e28ea98
+langcode: fr
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.page_informations.field_contenu
+    - node.type.page_informations
+  module:
+    - user
+id: node.page_informations.teaser
+targetEntityType: node
+bundle: page_informations
+mode: teaser
+content:
+  links:
+    weight: 100
+    settings: {  }
+    third_party_settings: {  }
+    region: content
+hidden:
+  field_contenu: true
+  langcode: true
