@@ -3,11 +3,13 @@ langcode: fr
 status: true
 dependencies:
   config:
+    - field.field.paragraph.composant_portefolio.field_couleur_du_texte
     - field.field.paragraph.composant_portefolio.field_image
     - field.field.paragraph.composant_portefolio.field_lien
     - field.field.paragraph.composant_portefolio.field_texte_principal
     - paragraphs.paragraphs_type.composant_portefolio
   module:
+    - color_field
     - link
     - media_library
 id: paragraph.composant_portefolio.default
@@ -15,15 +17,21 @@ targetEntityType: paragraph
 bundle: composant_portefolio
 mode: default
 content:
+  field_couleur_du_texte:
+    weight: 1
+    settings: {  }
+    third_party_settings: {  }
+    type: color_field_widget_html5
+    region: content
   field_image:
-    weight: 2
+    weight: 3
     settings:
       media_types: {  }
     third_party_settings: {  }
     type: media_library_widget
     region: content
   field_lien:
-    weight: 1
+    weight: 2
     settings:
       placeholder_url: ''
       placeholder_title: ''

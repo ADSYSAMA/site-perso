@@ -1,0 +1,10 @@
+uuid: ad626894-a494-468e-84ed-9db389b749f6
+langcode: fr
+status: true
+dependencies:
+  module:
+    - media
+id: media.600x350
+label: 600x350
+targetEntityType: media
+cache: true

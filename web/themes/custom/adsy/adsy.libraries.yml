@@ -3,6 +3,7 @@ global-styling:
     theme:
       css/style.css: {}
       css/hover-effect.css: {}
+      //fonts.googleapis.com/css?family=Raleway:400,800,300: {}
       //stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css: { type: external, minified: true }
       //unpkg.com/swiper/swiper-bundle.min.css: { type: external, minified: true }
 

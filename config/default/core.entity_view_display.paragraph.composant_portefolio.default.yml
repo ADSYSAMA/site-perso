@@ -3,17 +3,28 @@ langcode: fr
 status: true
 dependencies:
   config:
+    - field.field.paragraph.composant_portefolio.field_couleur_du_texte
     - field.field.paragraph.composant_portefolio.field_image
     - field.field.paragraph.composant_portefolio.field_lien
     - field.field.paragraph.composant_portefolio.field_texte_principal
     - paragraphs.paragraphs_type.composant_portefolio
   module:
+    - color_field
     - link
 id: paragraph.composant_portefolio.default
 targetEntityType: paragraph
 bundle: composant_portefolio
 mode: default
 content:
+  field_couleur_du_texte:
+    weight: 3
+    label: hidden
+    settings:
+      format: hex
+      opacity: '1'
+    third_party_settings: {  }
+    type: color_field_formatter_text
+    region: content
   field_image:
     weight: 2
     label: hidden
