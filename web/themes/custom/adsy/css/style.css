@@ -62,3 +62,11 @@ header .navbar {
 .navbar a:hover {
   color: turquoise;
 }
+
+#search-form label, .search-help-link{
+  display: none;
+}
+
+.search-page h2 {
+  display: none;
+}
