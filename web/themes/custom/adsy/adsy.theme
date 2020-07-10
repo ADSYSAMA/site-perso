@@ -24,3 +24,8 @@ function adsy_theme_suggestions_input_alter(&$suggestions, array $variables) {
 function adsy_form_search_block_form_alter(&$form, \Drupal\Core\Form\FormStateInterface $form_state, $form_id) {
   $form['actions']['submit']['#attributes']['data-twig-suggestion'] = 'search-bar';
 }
+
+function adsy_form_contact_message_feedback_form_alter(&$form, \Drupal\Core\Form\FormStateInterface $form_state, $form_id) {
+  $form['actions']['submit']['#attributes']['class'][] = 'my-2 mx-0';
+  unset($form['actions']['preview']);
+}
