@@ -1,9 +1,16 @@
-<div class='node-article container col-6 border rounded p-0 mt-4'>
-    {{ content.field_image }}
-    <div class='p-3'>
-        <a href='{{ url }}' class='my-3 h3'>{{ label }}</a>
-        <div class='text-justify mt-2'>
-            {{ content.field_contenu }}.....
-        </div>
+<div class='node-article node-article-teaser container col col-lg-3 border rounded p-0 mt-4 mx-3'>
+  <div class='hover08 column'>
+    <figure>
+      {{ content.field_image }}
+    </figure>
+  </div>
+  <div class='p-3 d-flex flex-column'>
+    <a href='{{ url }}' class='my-3 h4'>{{ label }}</a>
+    <div class='date my-2'>
+      {{ 'Publié le ' }}{{ node.getCreatedTime()|date('d/m/Y') }}
     </div>
+    <div class='text-justify mt-3'>
+      {{ content.field_contenu }}
+    </div>
+  </div>
 </div>

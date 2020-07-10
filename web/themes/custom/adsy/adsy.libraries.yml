@@ -3,7 +3,9 @@ global-styling:
     theme:
       css/style.css: {}
       css/hover-effect.css: {}
+      css/hover-text-effect.css: {}
       //fonts.googleapis.com/css?family=Raleway:400,800,300: {}
+      //fonts.googleapis.com/css?family=Poppins:400,800,300: {}
       //unpkg.com/swiper/swiper-bundle.min.css: { type: external, minified: true }
 
 global-scripts:

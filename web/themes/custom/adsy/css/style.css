@@ -14,9 +14,18 @@ h2 {
   text-transform: uppercase;
 }
 
+a:hover {
+  color: darkturquoise;
+}
+
 img {
   height: auto;
   width: auto;
+}
+
+.row {
+  margin-right: 0;
+  margin-left: 0;
 }
 
 .strate-couleur-texte {
@@ -59,11 +68,7 @@ header .navbar {
   border-bottom: 1px dashed blueviolet;
 }
 
-.navbar a:hover {
-  color: turquoise;
-}
-
-#search-form label, .search-help-link{
+#search-form label, .search-help-link, .search-advanced{
   display: none;
 }
 
@@ -73,8 +78,33 @@ header .navbar {
 
 footer {
   background-color: lightblue;
+  position: initial;
+  bottom: 0;
+  width: 100%;
 }
 
-#contact-message-feedback-form {
+.node-article-teaser {
+  box-shadow: 0 2px 4px 0 rgba(50,50,93,0.1);
+}
 
+.node-article a {
+  font-family: 'Poppins', sans-serif;
+}
+
+.node-article a:hover {
+  text-decoration: none;
+}
+
+.node-article-teaser p {
+  display: inline;
+}
+
+.node-article-teaser .text-justify {
+  line-height: 1;
+}
+
+.node-article-teaser .date {
+  color: #aaa;
+  font-size: 13px;
+  font-weight: 400;
 }

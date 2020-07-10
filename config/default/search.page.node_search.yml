@@ -13,3 +13,4 @@ configuration:
   rankings: {  }
   excluded_bundles:
     page_accueil: page_accueil
+    page_portefolio: page_portefolio
