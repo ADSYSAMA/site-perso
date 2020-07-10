@@ -29,9 +29,9 @@
     <h3>{{ title }}</h3>
   {%- endif -%}
   {%- if items -%}
-    <{{ list_type }}{{ attributes }}>
+    <{{ list_type }}{{ attributes.addClass('px-0') }}>
     {%- for item in items -%}
-      <li{{ item.attributes }}>{{ item.value }}</li>
+      <li class='my-5 ml-0' {{ item.attributes }}>{{ item.value }}</li>
     {%- endfor -%}
     </{{ list_type }}>
   {%- else -%}

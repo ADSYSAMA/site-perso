@@ -57,16 +57,16 @@
  */
 #}
 {{ attach_library('classy/search-results') }}
-{{ title_prefix }}
 <h3{{ title_attributes.addClass('search-result__title') }}>
-  <a href='{{ url }}'>{{ title }}</a>
+  <div class='titre'>
+    <a href='{{ url }}'>{{ title }}</a>
+  </div>
 </h3>
-{{ title_suffix }}
-<div class='search-result__snippet-info'>
+{% if info %}
+  <p class='search-result__info'>{{ 'Publié le ' }}{{ info_split.date }}</p>
+{% endif %}
+<div class='search-result__snippet-info my-2'>
   {% if snippet %}
     <p{{ content_attributes.addClass('search-result__snippet') }}>{{ snippet }}</p>
-  {% endif %}
-  {% if info %}
-    <p class='search-result__info'>{{ 'Publié le ' }}{{ info_split.date }}</p>
   {% endif %}
 </div>

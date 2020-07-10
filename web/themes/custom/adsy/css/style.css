@@ -92,6 +92,28 @@ header .navbar {
   display: none;
 }
 
+.search-result__title {
+  width: fit-content;
+}
+
+.search-results .search-result__info {
+  font-size: 13px;
+  color: gray;
+}
+
+.search-results .titre {
+  width: auto;
+  min-width: 400px;
+  border-bottom: 1px solid blueviolet;
+}
+
+.search-results a {
+  font-family: 'Poppins';
+  text-decoration: none;
+  text-transform: uppercase;
+
+}
+
 footer {
   background-color: lightblue;
   position: initial;
