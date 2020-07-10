@@ -57,11 +57,11 @@
  */
 #}
 {{ attach_library('classy/search-results') }}
-<h3{{ title_attributes.addClass('search-result__title') }}>
+<h4{{ title_attributes.addClass('search-result__title') }}>
   <div class='titre'>
     <a href='{{ url }}'>{{ title }}</a>
   </div>
-</h3>
+</h4>
 {% if info %}
   <p class='search-result__info'>{{ 'Publié le ' }}{{ info_split.date }}</p>
 {% endif %}
