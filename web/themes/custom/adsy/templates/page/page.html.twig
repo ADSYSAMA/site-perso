@@ -1,4 +1,4 @@
-<div class='row my-2 mx-0'>
+<div class='row py-2 mx-0'>
   <a href='{{ url('<front>') }}' class='col-lg-1 offset-lg-2'>
     <img src='/{{ directory }}/img/logo_adsy.png' class='img-fluid rounded-circle'>
   </a>
@@ -37,13 +37,13 @@
   {{ page.content }}
   {% block after_content %}{% endblock %}
   {% if page.sidebar_first %}
-    <aside class="layout-sidebar-first" role="complementary">
+    <aside class='layout-sidebar-first' role='complementary'>
       {{ page.sidebar_first }}
     </aside>
   {% endif %}
 
   {% if page.sidebar_second %}
-    <aside class="layout-sidebar-second" role="complementary">
+    <aside class='layout-sidebar-second' role='complementary'>
       {{ page.sidebar_second }}
     </aside>
   {% endif %}
