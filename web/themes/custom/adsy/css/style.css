@@ -40,6 +40,10 @@ img {
   min-height: 300px;
 }
 
+.strate-swiper, .view-display-id-page_accueil {
+  border-top: 0.7px solid blueviolet !important;
+}
+
 .swiper-container {
   width: 100%;
   height: 100%;
@@ -68,12 +72,20 @@ img {
 }
 
 header .navbar {
-  border-top: 1px dashed blueviolet;
-  border-bottom: 1px dashed blueviolet;
+  border-top: 0.7px solid blueviolet;
+}
+
+.navbar .block-search form .form-actions {
+  margin: 0;
 }
 
 #search-form label, .search-help-link, .search-advanced{
   display: none;
+}
+
+#search-form .container-inline {
+  display: flex;
+  flex-direction: row;
 }
 
 .search-page h2 {
