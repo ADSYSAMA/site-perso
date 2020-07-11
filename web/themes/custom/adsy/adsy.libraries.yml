@@ -5,6 +5,7 @@ global-styling:
       css/hover-effect.css: {}
       css/hover-text-effect.css: {}
       css/buttons.css: {}
+      css/footer.css: {}
       //fonts.googleapis.com/css?family=Raleway:400,800,300: {}
       //fonts.googleapis.com/css?family=Poppins:400,800,300: {}
       //unpkg.com/swiper/swiper-bundle.min.css: { type: external, minified: true }

@@ -50,7 +50,10 @@
 </main>
 
 {% if page.footer %}
-  <footer class='mt-auto px-0 py-5 {{ footer_classes }}'>
+  <footer class='mt-auto px-0 {{ footer_classes }}'>
     {{ page.footer }}
+    <div class='footer-copyright text-center'>© 2020 Copyright:
+      <a href='{{ url('<front>') }}'> adsy.com</a>
+    </div>
   </footer>
 {% endif %}
