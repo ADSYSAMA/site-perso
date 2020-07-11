@@ -116,9 +116,8 @@ header .navbar {
 
 footer {
   background-color: lightblue;
-  position: initial;
-  bottom: 0;
   width: 100%;
+  height: auto;
 }
 
 .node-article-teaser {
