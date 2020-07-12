@@ -1,3 +1,9 @@
+footer {
+  background-color: lightblue;
+  width: 100%;
+  height: auto;
+}
+
 .social-btns .btn.facebook:before {
   background-color: #3b5998;
 }
@@ -39,6 +45,12 @@
 }
 .social-btns .btn.linkedin .svg-inline--fa {
   color: #1877b4;
+}
+.social-btns .btn.gitlab:before {
+  background-color: #faa227;
+}
+.social-btns .btn.gitlab .svg-inline--fa {
+  color: #faa227;
 }
 
 .social-btns .btn,
