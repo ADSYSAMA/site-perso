@@ -1,12 +1,17 @@
 // Include bootstrap variables definitions overrides.
 @import 'overrides/variables';
 
-// Include parent theme with all things Boostrap for full override
-@import "../../../contrib/bootstrap4/scss/style";
-
 // Include custom sub theme.
 @import 'custom/variables';
 
 // Include custom sub theme.
-//@import 'custom/mixins/misc';
-//@import 'custom/misc';
+@import 'custom/global';
+@import 'custom/search';
+
+// Node
+@import 'custom/article';
+
+// Strates
+@import 'custom/strate_cards';
+@import 'custom/strate_couleur_texte';
+@import 'custom/strate_swiper';
