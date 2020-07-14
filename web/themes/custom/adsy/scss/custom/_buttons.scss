@@ -1,11 +1,12 @@
 /* Buttons */
 
 .btn {
-  color: $white;
+  color: $adsy-white;
   background-color: $adsy-blue;
   border-color: $adsy-blue;
+  border-radius: 0;
   &:hover {
-    color: $teal;
+    color: $adsy-light-blue;
     text-decoration: none;
   }
 }

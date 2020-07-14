@@ -3,9 +3,22 @@ body {
 }
 
 header {
+  background-color: $adsy-white;
+  .logo {
+    max-width: fit-content;
+  }
   .navbar {
-    border-top: 0.7px solid blueviolet;
-    border-bottom: 0.7px solid blueviolet;
+    width: 100%;
+    ul {
+      width: 100%;
+      place-content: space-around;
+      text-transform: uppercase;
+      font-weight: 700;
+      a {
+        font-size: 1.1rem;
+        font-weight: 600;
+      }
+    }
   }
 }
 
@@ -23,11 +36,13 @@ h2 {
 
 p {
   line-height: 1;
+  color: $black
 }
 
 a {
+  color: $adsy-dark-blue;
   &:hover {
-    color: $teal;
+    color: $adsy-light-blue;
   }
 }
 
