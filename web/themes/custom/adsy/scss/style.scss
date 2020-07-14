@@ -1,5 +1,6 @@
 // Include bootstrap variables definitions overrides.
 @import 'overrides/variables';
+@import "../../../contrib/bootstrap4/scss/style";
 
 // Include custom sub theme.
 @import 'custom/variables';
@@ -8,6 +9,10 @@
 @import 'custom/global';
 @import 'custom/search';
 @import 'custom/footer';
+
+//Effects
+@import 'custom/buttons';
+@import 'custom/hover_image_effects';
 
 // Node
 @import 'custom/article';

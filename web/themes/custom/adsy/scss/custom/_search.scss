@@ -39,15 +39,15 @@
 .search-results {
   .search-result__info {
     font-size: 13px;
-    color: gray;
+    color: $gray-600;
   }
   .titre {
     width: auto;
     min-width: 400px;
-    border-bottom: 1px solid blueviolet;
+    border-bottom: 1px solid $adsy-blue;
   }
   a {
-    font-family: 'Poppins';
+    font-family: 'Poppins', sans-serif;
     text-decoration: none;
     text-transform: uppercase;
   }

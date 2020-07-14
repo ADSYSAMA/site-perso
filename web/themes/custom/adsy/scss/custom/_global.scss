@@ -27,7 +27,7 @@ p {
 
 a {
   &:hover {
-    color: darkturquoise;
+    color: $teal;
   }
 }
 
@@ -42,5 +42,5 @@ img {
 }
 
 .border-primary {
-  border-color: #dee2e6 !important;
+  border-color: $adsy-blue !important;
 }
