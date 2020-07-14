@@ -62,3 +62,7 @@ Dans le dossier thème
 - ``npm install``
 - ``npm install -g sass``
 - build le css : ``sass ./web/themes/custom/adsy/scss/style.scss ./web/themes/custom/adsy/css/style.css``
+
+#### Dump la base de données depuis l'extérieur du Docker
+- ``docker exec -i [nom_du_docker] mysqldump -u[user_bdd] -p[password_bdd] [nom_de_la_bdd] > [nom_du_fichier_sql]``
+- ``docker exec -i site-perso_mysql_1 mysqldump -uroot -proot site_perso > site_perso.sql``
