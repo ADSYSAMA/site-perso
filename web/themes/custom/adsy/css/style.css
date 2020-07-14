@@ -10313,6 +10313,10 @@ h2 {
   text-transform: uppercase;
 }
 
+h3 {
+  color: #1d3557;
+}
+
 p {
   line-height: 1;
   color: #000;
@@ -10333,10 +10337,6 @@ img {
 .row {
   margin-right: 0;
   margin-left: 0;
-}
-
-.border-primary {
-  border-color: #457b9d !important;
 }
 
 .navbar .block-search form .form-actions {

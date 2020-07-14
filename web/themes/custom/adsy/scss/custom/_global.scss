@@ -34,6 +34,10 @@ h2 {
   text-transform: uppercase;
 }
 
+h3 {
+  color: $adsy-dark-blue;
+}
+
 p {
   line-height: 1;
   color: $black
@@ -54,8 +58,4 @@ img {
 .row {
   margin-right: 0;
   margin-left: 0;
-}
-
-.border-primary {
-  border-color: $adsy-blue !important;
 }

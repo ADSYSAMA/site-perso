@@ -5,10 +5,13 @@
  * adsy theme file.
  */
 
+function adsy_theme_suggestions_page_alter(array &$suggestions, array $variables) {
+  if ($node = \Drupal::routeMatch()->getParameter('node')) {
+    $content_type = $node->bundle();
+    $suggestions[] = 'page__'.$content_type;
+  }
+}
 
-/**
- * Implements hook_theme_suggestions_HOOK_alter() for form templates.
- */
 function adsy_theme_suggestions_form_alter(array &$suggestions, array $variables) {
     $suggestions[] = sprintf('form__%s', $variables['element']['#form_id']);
 }
