@@ -2,8 +2,9 @@ body {
   font-family: "Poppins", sans-serif;
 }
 
-p {
-  line-height: 1;
+header .navbar {
+  border-top: 0.7px solid blueviolet;
+  border-bottom: 0.7px solid blueviolet;
 }
 
 h1 {
@@ -16,6 +17,10 @@ h1 {
 h2 {
   font-size: 34px;
   text-transform: uppercase;
+}
+
+p {
+  line-height: 1;
 }
 
 a:hover {
@@ -36,22 +41,24 @@ img {
   border-color: #dee2e6 !important;
 }
 
-header .navbar {
-  border-top: 0.7px solid blueviolet;
-  border-bottom: 0.7px solid blueviolet;
-}
-
 .navbar .block-search form .form-actions {
   margin: 0;
 }
 
-#search-form label, .search-help-link, .search-advanced {
+#search-form label {
   display: none;
 }
-
 #search-form .container-inline {
   display: flex;
   flex-direction: row;
+}
+
+.search-help-link {
+  display: none;
+}
+
+.search-advanced {
+  display: none;
 }
 
 .search-page h2 {
@@ -66,13 +73,11 @@ header .navbar {
   font-size: 13px;
   color: gray;
 }
-
 .search-results .titre {
   width: auto;
   min-width: 400px;
   border-bottom: 1px solid blueviolet;
 }
-
 .search-results a {
   font-family: "Poppins";
   text-decoration: none;
@@ -85,110 +90,65 @@ footer {
   height: auto;
 }
 
-.social-btns .btn.facebook:before {
-  background-color: #3b5998;
-}
-
-.social-btns .btn.facebook .svg-inline--fa {
-  color: #3b5998;
-}
-
-.social-btns .btn.twitter:before {
-  background-color: #3cf;
-}
-
-.social-btns .btn.twitter .svg-inline--fa {
-  color: #3cf;
-}
-
-.social-btns .btn.google:before {
-  background-color: #dc4a38;
-}
-
-.social-btns .btn.google .svg-inline--fa {
-  color: #dc4a38;
-}
-
-.social-btns .btn.dribbble:before {
-  background-color: #f26798;
-}
-
-.social-btns .btn.dribbble .svg-inline--fa {
-  color: #f26798;
-}
-
-.social-btns .btn.skype:before {
-  background-color: #00aff0;
-}
-
-.social-btns .btn.skype .svg-inline--fa {
-  color: #00aff0;
-}
-
-.social-btns .btn.drupal:before {
-  background-color: #1678be;
-}
-
-.social-btns .btn.drupal .svg-inline--fa {
-  color: #1678be;
-}
-
-.social-btns .btn.linkedin:before {
-  background-color: #1877b4;
-}
-
-.social-btns .btn.linkedin .svg-inline--fa {
-  color: #1877b4;
-}
-
-.social-btns .btn.gitlab:before {
-  background-color: #faa227;
-}
-
-.social-btns .btn.gitlab .svg-inline--fa {
-  color: #faa227;
-}
-
-.social-btns .btn,
-.social-btns .btn:before,
-.social-btns .btn .svg-inline--fa {
-  -webkit-transition: all 0.35s;
-  transition: all 0.35s;
-  -webkit-transition-timing-function: cubic-bezier(0.31, -0.105, 0.43, 1.59);
-  transition-timing-function: cubic-bezier(0.31, -0.105, 0.43, 1.59);
-}
-
-.social-btns .btn:before {
-  top: 90%;
-  left: -110%;
-}
-
-.social-btns .btn .svg-inline--fa {
-  -webkit-transform: scale(0.8);
-  transform: scale(0.8);
-}
-
-.social-btns .btn:focus:before,
-.social-btns .btn:hover:before {
-  top: -10%;
-  left: -10%;
-}
-
-.social-btns .btn:focus .svg-inline--fa,
-.social-btns .btn:hover .svg-inline--fa {
-  color: #fff;
-  -webkit-transform: scale(1);
-  transform: scale(1);
-}
-
 .social-btns {
   height: auto;
   margin: auto;
   font-size: 0;
   text-align: center;
 }
-
+.social-btns .btn.facebook:before {
+  background-color: #3b5998;
+}
+.social-btns .btn.facebook .svg-inline--fa {
+  color: #3b5998;
+}
+.social-btns .btn.twitter:before {
+  background-color: #3cf;
+}
+.social-btns .btn.twitter .svg-inline--fa {
+  color: #3cf;
+}
+.social-btns .btn.google:before {
+  background-color: #dc4a38;
+}
+.social-btns .btn.google .svg-inline--fa {
+  color: #dc4a38;
+}
+.social-btns .btn.dribbble:before {
+  background-color: #f26798;
+}
+.social-btns .btn.dribbble .svg-inline--fa {
+  color: #f26798;
+}
+.social-btns .btn.skype:before {
+  background-color: #00aff0;
+}
+.social-btns .btn.skype .svg-inline--fa {
+  color: #00aff0;
+}
+.social-btns .btn.drupal:before {
+  background-color: #1678be;
+}
+.social-btns .btn.drupal .svg-inline--fa {
+  color: #1678be;
+}
+.social-btns .btn.linkedin:before {
+  background-color: #1877b4;
+}
+.social-btns .btn.linkedin .svg-inline--fa {
+  color: #1877b4;
+}
+.social-btns .btn.gitlab:before {
+  background-color: #faa227;
+}
+.social-btns .btn.gitlab .svg-inline--fa {
+  color: #faa227;
+}
 .social-btns .btn {
+  -webkit-transition: all 0.35s;
+  transition: all 0.35s;
+  -webkit-transition-timing-function: cubic-bezier(0.31, -0.105, 0.43, 1.59);
+  transition-timing-function: cubic-bezier(0.31, -0.105, 0.43, 1.59);
   display: inline-block;
   background-color: #fff;
   width: 90px;
@@ -203,8 +163,13 @@ footer {
   box-shadow: 0 5px 15px -5px rgba(0, 0, 0, 0.1);
   opacity: 0.99;
 }
-
 .social-btns .btn:before {
+  -webkit-transition: all 0.35s;
+  transition: all 0.35s;
+  -webkit-transition-timing-function: cubic-bezier(0.31, -0.105, 0.43, 1.59);
+  transition-timing-function: cubic-bezier(0.31, -0.105, 0.43, 1.59);
+  top: 90%;
+  left: -110%;
   content: "";
   width: 120%;
   height: 120%;
@@ -212,36 +177,55 @@ footer {
   -webkit-transform: rotate(45deg);
   transform: rotate(45deg);
 }
-
 .social-btns .btn .svg-inline--fa {
+  -webkit-transition: all 0.35s;
+  transition: all 0.35s;
+  -webkit-transition-timing-function: cubic-bezier(0.31, -0.105, 0.43, 1.59);
+  transition-timing-function: cubic-bezier(0.31, -0.105, 0.43, 1.59);
+  -webkit-transform: scale(0.8);
+  transform: scale(0.8);
   font-size: 38px;
   vertical-align: middle;
+}
+.social-btns .btn:focus:before {
+  top: -10%;
+  left: -10%;
+}
+.social-btns .btn:focus .svg-inline--fa {
+  color: #fff;
+  -webkit-transform: scale(1);
+  transform: scale(1);
+}
+.social-btns .btn:hover:before {
+  top: -10%;
+  left: -10%;
+}
+.social-btns .btn:hover .svg-inline--fa {
+  color: #fff;
+  -webkit-transform: scale(1);
+  transform: scale(1);
 }
 
 .node-article-teaser {
   box-shadow: 0 2px 4px 0 rgba(50, 50, 93, 0.1);
 }
-
-.node-article a {
-  font-family: "Poppins", sans-serif;
-}
-
-.node-article a:hover {
-  text-decoration: none;
-}
-
 .node-article-teaser p {
   display: inline;
 }
-
 .node-article-teaser .text-justify {
   line-height: 1;
 }
-
 .node-article-teaser .date {
   color: #aaa;
   font-size: 13px;
   font-weight: 400;
+}
+
+.node-article a {
+  font-family: "Poppins", sans-serif;
+}
+.node-article a:hover {
+  text-decoration: none;
 }
 
 .strate-cards .col-12 {
@@ -252,7 +236,11 @@ footer {
   min-height: 500px;
 }
 
-.strate-swiper, .view-display-id-page_accueil {
+.strate-swiper {
+  border-top: 0.7px solid blueviolet !important;
+}
+
+.view-display-id-page_accueil {
   border-top: 0.7px solid blueviolet !important;
 }
 

@@ -1,25 +1,23 @@
 .node-article-teaser {
   box-shadow: 0 2px 4px 0 rgba(50,50,93,0.1);
+  p {
+    display: inline;
+  }
+  .text-justify {
+    line-height: 1;
+  }
+  .date {
+    color: #aaa;
+    font-size: 13px;
+    font-weight: 400;
+  }
 }
 
-.node-article a {
-  font-family: 'Poppins', sans-serif;
-}
-
-.node-article a:hover {
-  text-decoration: none;
-}
-
-.node-article-teaser p {
-  display: inline;
-}
-
-.node-article-teaser .text-justify {
-  line-height: 1;
-}
-
-.node-article-teaser .date {
-  color: #aaa;
-  font-size: 13px;
-  font-weight: 400;
+.node-article {
+  a {
+    font-family: 'Poppins', sans-serif;
+    &:hover {
+      text-decoration: none;
+    }
+  }
 }
