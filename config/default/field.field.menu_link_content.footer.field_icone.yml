@@ -1,0 +1,21 @@
+uuid: 357fa848-9cd1-45c8-9ab3-0525a0c44e3d
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.menu_link_content.field_icone
+    - system.menu.footer
+  module:
+    - fontawesome
+id: menu_link_content.footer.field_icone
+field_name: field_icone
+entity_type: menu_link_content
+bundle: footer
+label: Icone
+description: ''
+required: false
+translatable: false
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: fontawesome_icon

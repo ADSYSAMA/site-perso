@@ -1,0 +1,29 @@
+uuid: fe8c5835-df9e-403c-ac6a-294ac208bcb3
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.menu_link_content.footer.field_icone
+    - system.menu.footer
+  module:
+    - fontawesome
+id: menu_link_content.footer.default
+targetEntityType: menu_link_content
+bundle: footer
+mode: default
+content:
+  children:
+    weight: 1
+    settings: {  }
+    third_party_settings: {  }
+    region: content
+  field_icone:
+    weight: 2
+    label: above
+    settings:
+      layers: false
+    third_party_settings: {  }
+    type: fontawesome_icon_formatter
+    region: content
+hidden:
+  langcode: true

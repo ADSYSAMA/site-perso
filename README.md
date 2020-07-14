@@ -9,4 +9,4 @@
 Dans le dossier thème
 - ``npm install``
 - ``npm install -g sass``
-- build le css : ``sass scss/style.scss css/style.css``
+- build le css : ``sass ./web/themes/custom/adsy/scss/style.scss ./web/themes/custom/adsy/css/style.css``
