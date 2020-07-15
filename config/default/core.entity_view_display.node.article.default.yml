@@ -5,6 +5,7 @@ dependencies:
   config:
     - field.field.node.article.field_contenu
     - field.field.node.article.field_image
+    - field.field.node.article.field_tags
     - node.type.article
   module:
     - text
@@ -29,6 +30,14 @@ content:
       view_mode: default
       link: false
     third_party_settings: {  }
+    region: content
+  field_tags:
+    weight: 103
+    label: hidden
+    settings:
+      link: false
+    third_party_settings: {  }
+    type: entity_reference_label
     region: content
   links:
     weight: 100

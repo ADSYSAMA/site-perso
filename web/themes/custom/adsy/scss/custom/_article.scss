@@ -20,4 +20,13 @@
       text-decoration: none;
     }
   }
+  .tag {
+    color: $adsy-blue;
+    background-color: $adsy-white;
+    border: 0.05rem solid $adsy-blue;
+    border-radius: 2%;
+  }
+  .fa-tags {
+    color: $adsy-dark-blue;
+  }
 }

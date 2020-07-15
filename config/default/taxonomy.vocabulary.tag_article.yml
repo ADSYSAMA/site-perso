@@ -1,0 +1,8 @@
+uuid: 0ebd0288-24db-4e1b-aa0a-d27d7f2d5401
+langcode: fr
+status: true
+dependencies: {  }
+name: 'Tag Article'
+vid: tag_article
+description: ''
+weight: 0
