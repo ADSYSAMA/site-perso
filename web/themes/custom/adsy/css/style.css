@@ -10795,6 +10795,9 @@ figure.effect-lily:hover h2 {
 .strate-cards .col-12 h3 {
   color: #1d3557;
 }
+.strate-cards .col-12 p {
+  font-size: 1rem;
+}
 
 .strate-couleur-texte {
   min-height: 500px;
