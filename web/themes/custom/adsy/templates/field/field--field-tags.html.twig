@@ -1,5 +1,12 @@
 {% for item in items %}
-  <span class='tag p-2 mx-2'>
-    {{ item.content }}
-  </span>
+  <form action='/blog' method='post'>
+    <input type='hidden' name='tag' value='{{ item.content['#termID'] }}' />
+    <button type='submit' class='tag-post'>
+      <a href='/blog'>
+        <span class='tag p-2 mx-2'>
+          {{ item.content['#termName'] }}
+        </span>
+      </a>
+    </button>
+  </form>
 {% endfor %}

@@ -10788,6 +10788,19 @@ figure.effect-lily:hover h2 {
 .node-article .fa-tags {
   color: #1d3557;
 }
+.node-article .tag-post {
+  border: none;
+  outline: none;
+  background: none;
+  cursor: pointer;
+  padding: 0;
+  font-family: inherit;
+  font-size: inherit;
+}
+
+.view-id-articles #views-exposed-form-articles-blog .form-checkboxes label {
+  margin-right: 25px;
+}
 
 .strate-cards .col-12 {
   min-height: 300px;

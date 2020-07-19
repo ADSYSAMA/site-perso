@@ -261,6 +261,9 @@ display:
         filters: false
         filter_groups: false
         exposed_form: false
+        arguments: false
+        relationships: false
+        group_by: false
       use_ajax: true
       style:
         type: default
@@ -345,7 +348,7 @@ display:
             operator: field_tags_target_id_op
             operator_limit_selection: false
             operator_list: {  }
-            identifier: field_tags
+            identifier: tags
             required: false
             remember: false
             multiple: true
@@ -371,7 +374,7 @@ display:
           limit: true
           vid: tag_article
           hierarchy: false
-          error_message: true
+          error_message: false
           plugin_id: taxonomy_index_tid
       filter_groups:
         operator: AND
@@ -384,7 +387,7 @@ display:
           reset_button: false
           reset_button_label: Reset
           exposed_sorts_label: 'Sort by'
-          expose_sort_order: true
+          expose_sort_order: false
           sort_asc_label: Asc
           sort_desc_label: Desc
           text_input_required: 'Sélectionnez n''importe quel filtre et cliquez sur Appliquer pour voir les résultats'
@@ -410,6 +413,9 @@ display:
                 select_all_none: false
                 select_all_none_nested: false
                 display_inline: 0
+      arguments: {  }
+      relationships: {  }
+      group_by: true
     cache_metadata:
       max-age: -1
       contexts:

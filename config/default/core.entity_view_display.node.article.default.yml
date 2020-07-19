@@ -8,6 +8,7 @@ dependencies:
     - field.field.node.article.field_tags
     - node.type.article
   module:
+    - adsy_twig
     - text
     - user
 id: node.article.default
@@ -34,10 +35,9 @@ content:
   field_tags:
     weight: 103
     label: hidden
-    settings:
-      link: false
+    settings: {  }
     third_party_settings: {  }
-    type: entity_reference_label
+    type: tag_article_formatter
     region: content
   links:
     weight: 100

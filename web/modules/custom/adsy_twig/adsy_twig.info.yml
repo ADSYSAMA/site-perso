@@ -1,0 +1,5 @@
+name: 'adsy_twig'
+type: module
+description: 'Twig module'
+core: 8.x
+package: 'Custom'
