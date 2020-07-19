@@ -10798,6 +10798,10 @@ figure.effect-lily:hover h2 {
   font-size: inherit;
 }
 
+.view-id-articles .view-header {
+  color: #e63946;
+  font-weight: 700;
+}
 .view-id-articles #views-exposed-form-articles-blog .form-checkboxes label {
   margin-right: 25px;
 }

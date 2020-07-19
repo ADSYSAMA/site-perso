@@ -55,7 +55,7 @@ display:
       pager:
         type: infinite_scroll
         options:
-          items_per_page: 1
+          items_per_page: 2
           offset: 0
           id: 0
           total_pages: null
@@ -72,7 +72,7 @@ display:
             offset_label: Offset
           views_infinite_scroll:
             button_text: 'Load More'
-            automatically_load_content: false
+            automatically_load_content: true
       style:
         type: default
         options:
@@ -264,6 +264,7 @@ display:
         arguments: false
         relationships: false
         group_by: false
+        header: false
       use_ajax: true
       style:
         type: default
@@ -416,6 +417,17 @@ display:
       arguments: {  }
       relationships: {  }
       group_by: true
+      header:
+        result:
+          id: result
+          table: views
+          field: result
+          relationship: none
+          group_type: group
+          admin_label: ''
+          empty: false
+          content: '@total articles'
+          plugin_id: result
     cache_metadata:
       max-age: -1
       contexts:

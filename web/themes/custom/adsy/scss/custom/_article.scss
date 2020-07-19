@@ -41,6 +41,10 @@
 }
 
 .view-id-articles {
+  .view-header {
+    color: $adsy-orange;
+    font-weight: 700;
+  }
   #views-exposed-form-articles-blog {
     .form-checkboxes {
       label {
