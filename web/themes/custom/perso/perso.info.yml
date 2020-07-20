@@ -1,12 +1,12 @@
-name: adsy
+name: perso
 type: theme
-description: 'Theme site Adsy'
+description: 'Theme site perso'
 core: 8.x
 base theme: bootstrap4
 
 libraries:
-  - adsy/global-styling
-  - adsy/global-scripts
+  - perso/global-styling
+  - perso/global-scripts
 
 # Regions.
 regions:

@@ -15,3 +15,21 @@ RUN apt-get install -y curl \
 
 # Install GIT
 RUN apt-get install -y git
+
+# Install vim
+RUN apt-get install -y vim
+
+# Install letsencrypt & cerbot
+RUN apt-get install -y software-properties-common \
+  && apt-get install -y certbot python-certbot-apache
+
+# Commandes de configuration HTTPS
+RUN echo "ServerName adsy.com" >> /etc/apache2/apache2.conf
+RUN mkdir -p /etc/apache2/ssl/
+COPY adsy.com.crt /etc/apache2/ssl/adsy.com.crt
+COPY adsy.com.key /etc/apache2/ssl/adsy.com.key
+RUN a2enmod rewrite
+RUN a2enmod ssl
+
+EXPOSE 80
+EXPOSE 443

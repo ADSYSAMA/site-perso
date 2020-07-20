@@ -1,0 +1,32 @@
+uuid: d2a1fc7c-8a28-4d49-80fb-3e9c73b53ce8
+langcode: fr
+status: true
+dependencies:
+  config:
+    - views.view.articles
+  module:
+    - node
+    - views
+  theme:
+    - perso
+id: perso_views_block__articles_page_accueil
+theme: perso
+region: content
+weight: 0
+provider: null
+plugin: 'views_block:articles-page_accueil'
+settings:
+  id: 'views_block:articles-page_accueil'
+  label: ''
+  provider: views
+  label_display: '0'
+  views_label: ''
+  items_per_page: none
+visibility:
+  node_type:
+    id: node_type
+    bundles:
+      page_accueil: page_accueil
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'

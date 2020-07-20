@@ -66,3 +66,6 @@ Dans le dossier thème
 #### Dump la base de données depuis l'extérieur du Docker
 - ``docker exec -i [nom_du_docker] mysqldump -u[user_bdd] -p[password_bdd] [nom_de_la_bdd] > [nom_du_fichier_sql]``
 - ``docker exec -i site-perso_mysql_1 mysqldump -uroot -proot site_perso > site_perso.sql``
+
+#### SSL
+certbot certonly --apache --agree-tos --no-eff-email -dry-run -d adsy.com --rsa-key-size 4096
