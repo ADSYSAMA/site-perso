@@ -30,6 +30,7 @@
 </header>
 
 <main role='main' class='{% block page_class %}{% endblock %}'>
+  {{ page.breadcrumb }}
   {% block before_content %}{% endblock %}
   {{ page.content }}
   {% block after_content %}{% endblock %}
@@ -50,7 +51,7 @@
   <footer class='mt-auto px-0 {{ footer_classes }}'>
     {{ page.footer }}
     <div class='footer-copyright text-center'>© 2020 Copyright:
-      <a href='{{ url('<front>') }}'> adsy.com</a>
+      <a href='{{ url('<front>') }}'>{{ url ('<front>') }}</a>
     </div>
   </footer>
 {% endif %}

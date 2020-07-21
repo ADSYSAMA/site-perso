@@ -1,0 +1,28 @@
+uuid: 918f0df2-7735-405f-bfc3-0dad14a45a24
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+    - system
+  theme:
+    - perso
+id: breadcrumbs
+theme: perso
+region: breadcrumb
+weight: 0
+provider: null
+plugin: system_breadcrumb_block
+settings:
+  id: system_breadcrumb_block
+  label: Breadcrumbs
+  provider: system
+  label_display: '0'
+visibility:
+  node_type:
+    id: node_type
+    bundles:
+      article: article
+    negate: false
+    context_mapping:
+      node: '@node.node_route_context:node'

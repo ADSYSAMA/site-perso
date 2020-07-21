@@ -27,6 +27,7 @@
         "drupal/core-project-message": "^8.8",
         "drupal/core-recommended": "^8",
         "drupal/devel": "^2.1",
+        "drupal/easy_breadcrumb": "^1.12",
         "drupal/field_group": "^3.1",
         "drupal/fontawesome": "^2.17",
         "drupal/menu_item_extras": "^2.11",

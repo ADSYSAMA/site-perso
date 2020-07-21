@@ -1,23 +1,22 @@
-uuid: 50ce6e2a-2575-4c60-bbe6-f30e1777a6f4
+uuid: 40b8a216-a20f-48ea-ad1b-cd7b8d810f3d
 langcode: fr
 status: true
 dependencies:
   module:
     - node
-id: page_de_base_pattern
-label: 'Page de base pattern'
+id: articles
+label: Articles
 type: 'canonical_entities:node'
-pattern: '/[node:title]'
+pattern: '/blog/[node:title]'
 selection_criteria:
-  dcfb408c-97f8-4e62-9ce4-df1aa73eb1ff:
+  170ff285-ee8d-4e05-8994-5e268357fbd6:
     id: node_type
     bundles:
       article: article
-      page: page
     negate: false
     context_mapping:
       node: node
-    uuid: dcfb408c-97f8-4e62-9ce4-df1aa73eb1ff
+    uuid: 170ff285-ee8d-4e05-8994-5e268357fbd6
 selection_logic: and
 weight: -5
 relationships: {  }
