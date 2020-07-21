@@ -10285,6 +10285,9 @@ header {
   background-color: #f1faee;
 }
 header .logo {
+  margin-right: 1rem;
+}
+header .logo img {
   max-width: fit-content;
 }
 header .navbar {
@@ -10314,6 +10317,7 @@ h2 {
 }
 
 h3 {
+  font-size: 28px;
   color: #1d3557;
 }
 
@@ -10340,6 +10344,41 @@ img {
   margin-left: 0;
 }
 
+@media (max-width: 992px) {
+  header {
+    flex-direction: column;
+    align-items: center;
+  }
+  header .logo {
+    margin-right: 0;
+  }
+  header .names {
+    flex-direction: column;
+    margin: 10px 0;
+  }
+  header .navbar {
+    border-top: 0.5px solid #a8dadc;
+    padding-top: 10px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+
+  h2 {
+    font-size: 26px;
+  }
+
+  h3 {
+    font-size: 22px;
+  }
+
+  p {
+    font-size: 14px;
+  }
+}
 .navbar .block-search form .form-actions {
   margin: 0;
 }
@@ -10507,6 +10546,10 @@ footer a {
   color: #fff;
   -webkit-transform: scale(1);
   transform: scale(1);
+}
+
+#contact-message-feedback-form input {
+  width: 100%;
 }
 
 /* Buttons */
@@ -10693,6 +10736,14 @@ figure.effect-lily:hover h2 {
   -webkit-transform: translate3d(0, 0, 0);
   transform: translate3d(0, 0, 0);
 }
+@media (max-width: 992px) {
+  figure.effect-lily img {
+    opacity: 0.85;
+  }
+  figure.effect-lily h2 {
+    -webkit-transform: translate3d(0, 10px, 0);
+  }
+}
 
 .column::after {
   content: "";
@@ -10816,10 +10867,23 @@ figure.effect-lily:hover h2 {
   font-size: 1rem;
 }
 
+@media (max-width: 992px) {
+  .strate-cards img {
+    width: 25%;
+  }
+  .strate-cards p {
+    font-size: 14px;
+  }
+}
 .strate-couleur-texte {
   min-height: 500px;
 }
 
+@media (max-width: 992px) {
+  .strate-couleur-texte {
+    min-height: 300px;
+  }
+}
 .strate-swiper {
   border-top: 0.7px solid #457b9d !important;
 }
@@ -10859,6 +10923,12 @@ figure.effect-lily:hover h2 {
   filter: blur(0);
   transform: scale(1);
   transition: 0.5s;
+}
+@media (max-width: 992px) {
+  .swiper-slide img {
+    filter: blur(0);
+    transform: scale(1);
+  }
 }
 
 /*# sourceMappingURL=style.css.map */
