@@ -1,3 +1,9 @@
 .strate-couleur-texte {
   min-height: 500px;
 }
+
+@media (max-width: $screen-min) {
+  .strate-couleur-texte {
+    min-height: 300px;
+  }
+}

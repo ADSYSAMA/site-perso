@@ -5,7 +5,10 @@ body {
 header {
   background-color: $adsy-white;
   .logo {
-    max-width: fit-content;
+    margin-right: 1rem;
+    img {
+      max-width: fit-content;
+    }
   }
   .navbar {
     width: 100%;
@@ -35,6 +38,7 @@ h2 {
 }
 
 h3 {
+  font-size: 28px;
   color: $adsy-dark-blue;
 }
 
@@ -59,4 +63,37 @@ img {
 .row {
   margin-right: 0;
   margin-left: 0;
+}
+
+@media (max-width: $screen-min) {
+  header {
+    flex-direction: column;
+    align-items: center;
+    .logo {
+      margin-right: 0;
+    }
+    .names {
+      flex-direction: column;
+      margin: 10px 0;
+    }
+    .navbar {
+      border-top: 0.5px solid $adsy-light-blue;
+      padding-top: 10px;
+      justify-content: center;
+      text-align: center;
+    }
+  }
+
+  h1 {
+    font-size: 30px;
+  }
+  h2 {
+    font-size: 26px;
+  }
+  h3 {
+    font-size: 22px;
+  }
+  p {
+    font-size: 14px;
+  }
 }

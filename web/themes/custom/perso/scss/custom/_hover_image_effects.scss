@@ -135,6 +135,14 @@ figure.effect-lily {
       transform: translate3d(0,0,0);
     }
   }
+  @media (max-width: $screen-min) {
+    img {
+      opacity: 0.85;
+    }
+    h2 {
+      -webkit-transform: translate3d(0,10px,0);
+    }
+  }
 }
 
 .column {

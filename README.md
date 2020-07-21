@@ -61,7 +61,7 @@ vendor/bin/phpcs --standard=Drupal  --standard=DrupalPractice --extensions=php,t
 Dans le dossier thème
 - ``npm install``
 - ``npm install -g sass``
-- build le css : ``sass ./web/themes/custom/adsy/scss/style.scss ./web/themes/custom/adsy/css/style.css``
+- build le css : ``sass ./web/themes/custom/perso/scss/style.scss ./web/themes/custom/perso/css/style.css``
 
 #### Dump la base de données depuis l'extérieur du Docker
 - ``docker exec -i [nom_du_docker] mysqldump -u[user_bdd] -p[password_bdd] [nom_de_la_bdd] > [nom_du_fichier_sql]``

@@ -9,3 +9,15 @@
     }
   }
 }
+
+@media (max-width: $screen-min) {
+  .strate-cards {
+    img {
+      width: 25%;
+    }
+    p {
+      font-size: 14px;
+    }
+  }
+}
+
