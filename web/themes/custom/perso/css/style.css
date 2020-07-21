@@ -10282,7 +10282,7 @@ body {
 }
 
 header {
-  background-color: #f1faee;
+  background-color: #fff;
 }
 header .logo {
   margin-right: 1rem;
@@ -10424,12 +10424,12 @@ img {
 
 footer {
   background-color: #457b9d;
-  color: #f1faee;
+  color: #fff;
   width: 100%;
   height: auto;
 }
 footer a {
-  color: #f1faee;
+  color: #fff;
 }
 
 .social-btns {
@@ -10554,7 +10554,7 @@ footer a {
 
 /* Buttons */
 .btn, a.button {
-  color: #f1faee;
+  color: #fff;
   background-color: #457b9d;
   border-color: #457b9d;
   border-radius: 0;
@@ -10832,7 +10832,7 @@ figure.effect-lily:hover h2 {
 }
 .node-article .tag {
   color: #457b9d;
-  background-color: #f1faee;
+  background-color: #fff;
   border: 0.05rem solid #457b9d;
   border-radius: 2%;
 }
