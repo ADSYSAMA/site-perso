@@ -1,6 +1,7 @@
 stages:
   - build
   - tests
+  - deploy
 
 build-composer:
   image: composer
@@ -16,6 +17,8 @@ php-cs:
     - echo "vendor/bin/phpcs --standard=Drupal  --standard=DrupalPractice --extensions=php,theme web/themes/custom"
 
 deploy:
+  stage: deploy
+  script:
   - 'command -v ssh-agent >/dev/null || ( apt-get update -y && apt-get install openssh-client -y )'
   - eval $(ssh-agent -s)
   - echo "$SSH_PRIVATE_KEY" | tr -d '\r' | ssh-add -
