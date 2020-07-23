@@ -5,8 +5,8 @@ smtp_encryption: tls
 smtp_credential_provider: swiftmailer
 smtp_credentials:
   swiftmailer:
-    username: ''
-    password: ''
+    username: contact@adsy.online
+    password: R-zbRQdB5DRu
 sendmail_path: /usr/sbin/sendmail
 sendmail_mode: bs
 spool_directory: ''
