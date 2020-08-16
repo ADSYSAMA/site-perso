@@ -30,6 +30,7 @@
         "drupal/easy_breadcrumb": "^1.12",
         "drupal/field_group": "^3.1",
         "drupal/fontawesome": "^2.17",
+        "drupal/google_analytics": "^3.1",
         "drupal/menu_item_extras": "^2.11",
         "drupal/paragraphs": "^1.11",
         "drupal/pathauto": "^1.6",

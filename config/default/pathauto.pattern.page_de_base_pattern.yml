@@ -1,0 +1,23 @@
+uuid: 50ce6e2a-2575-4c60-bbe6-f30e1777a6f4
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+id: page_de_base_pattern
+label: 'Page de base pattern'
+type: 'canonical_entities:node'
+pattern: '/[node:title]'
+selection_criteria:
+  dcfb408c-97f8-4e62-9ce4-df1aa73eb1ff:
+    id: node_type
+    bundles:
+      article: article
+      page: page
+    negate: false
+    context_mapping:
+      node: node
+    uuid: dcfb408c-97f8-4e62-9ce4-df1aa73eb1ff
+selection_logic: and
+weight: -5
+relationships: {  }
