@@ -1,19 +1,19 @@
-uuid: c9fa16f9-70d0-4603-b5de-deff3f913730
+uuid: f85bc244-93c9-467d-9f95-245c363d690b
 langcode: fr
 status: true
 dependencies:
   config:
-    - field.storage.paragraph.field_image
+    - field.storage.node.field_image_teaser
     - media.type.image
-    - paragraphs.paragraphs_type.composant_portefolio
-id: paragraph.composant_portefolio.field_image
-field_name: field_image
-entity_type: paragraph
-bundle: composant_portefolio
-label: Image
+    - node.type.site_portfolio
+id: node.site_portfolio.field_image_teaser
+field_name: field_image_teaser
+entity_type: node
+bundle: site_portfolio
+label: 'Image teaser'
 description: ''
 required: true
-translatable: true
+translatable: false
 default_value: {  }
 default_value_callback: ''
 settings:

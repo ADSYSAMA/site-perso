@@ -1,0 +1,21 @@
+uuid: 1070850c-9c62-4e2a-aa3c-5f68d34144f0
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.storage.node.field_contenu
+    - node.type.site_portfolio
+  module:
+    - text
+id: node.site_portfolio.field_contenu
+field_name: field_contenu
+entity_type: node
+bundle: site_portfolio
+label: Contenu
+description: ''
+required: true
+translatable: true
+default_value: {  }
+default_value_callback: ''
+settings: {  }
+field_type: text_long

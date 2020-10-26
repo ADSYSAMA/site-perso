@@ -1,0 +1,11 @@
+uuid: b1df51df-368b-4453-acc5-152aceefa667
+langcode: fr
+status: true
+dependencies:
+  config:
+    - node.type.site_portfolio
+id: node.site_portfolio
+target_entity_type_id: node
+target_bundle: site_portfolio
+default_langcode: site_default
+language_alterable: false

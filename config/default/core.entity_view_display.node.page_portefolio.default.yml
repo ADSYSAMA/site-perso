@@ -4,10 +4,8 @@ status: true
 dependencies:
   config:
     - field.field.node.page_portefolio.field_contenu
-    - field.field.node.page_portefolio.field_strates
     - node.type.page_portefolio
   module:
-    - entity_reference_revisions
     - text
     - user
 id: node.page_portefolio.default
@@ -21,15 +19,6 @@ content:
     settings: {  }
     third_party_settings: {  }
     type: text_default
-    region: content
-  field_strates:
-    weight: 102
-    label: above
-    settings:
-      view_mode: default
-      link: ''
-    third_party_settings: {  }
-    type: entity_reference_revisions_entity_view
     region: content
   links:
     weight: 100

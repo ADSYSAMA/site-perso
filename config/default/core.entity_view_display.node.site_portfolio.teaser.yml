@@ -1,0 +1,39 @@
+uuid: e9b0d633-bc19-43af-87b7-809188d1af57
+langcode: fr
+status: true
+dependencies:
+  config:
+    - core.entity_view_mode.node.teaser
+    - field.field.node.site_portfolio.field_contenu
+    - field.field.node.site_portfolio.field_image_teaser
+    - field.field.node.site_portfolio.field_images
+    - field.field.node.site_portfolio.field_logo
+    - field.field.node.site_portfolio.field_url
+    - node.type.site_portfolio
+  module:
+    - user
+id: node.site_portfolio.teaser
+targetEntityType: node
+bundle: site_portfolio
+mode: teaser
+content:
+  field_image_teaser:
+    type: entity_reference_entity_view
+    weight: 1
+    region: content
+    label: hidden
+    settings:
+      link: true
+      view_mode: default
+    third_party_settings: {  }
+  links:
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  field_contenu: true
+  field_images: true
+  field_logo: true
+  field_url: true
+  langcode: true

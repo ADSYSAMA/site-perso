@@ -84,3 +84,7 @@ function perso_form_views_exposed_form_alter(&$form, \Drupal\Core\Form\FormState
     }
   }
 }
+
+function perso_preprocess_node__page_portefolio(&$variables) {
+  $variables['view'] = views_embed_view('portfolio');
+}

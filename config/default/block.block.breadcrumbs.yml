@@ -23,6 +23,7 @@ visibility:
     id: node_type
     bundles:
       article: article
+      site_portfolio: site_portfolio
     negate: false
     context_mapping:
       node: '@node.node_route_context:node'

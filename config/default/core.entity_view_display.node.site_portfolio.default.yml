@@ -1,0 +1,65 @@
+uuid: b07e86a2-1615-419a-98cc-7d4ddfa44243
+langcode: fr
+status: true
+dependencies:
+  config:
+    - field.field.node.site_portfolio.field_contenu
+    - field.field.node.site_portfolio.field_image_teaser
+    - field.field.node.site_portfolio.field_images
+    - field.field.node.site_portfolio.field_logo
+    - field.field.node.site_portfolio.field_url
+    - node.type.site_portfolio
+  module:
+    - link
+    - text
+    - user
+id: node.site_portfolio.default
+targetEntityType: node
+bundle: site_portfolio
+mode: default
+content:
+  field_contenu:
+    weight: 1
+    label: hidden
+    settings: {  }
+    third_party_settings: {  }
+    type: text_default
+    region: content
+  field_images:
+    type: entity_reference_entity_view
+    weight: 3
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    region: content
+  field_logo:
+    type: entity_reference_entity_view
+    weight: 4
+    label: hidden
+    settings:
+      view_mode: default
+      link: false
+    third_party_settings: {  }
+    region: content
+  field_url:
+    weight: 2
+    label: hidden
+    settings:
+      trim_length: null
+      target: _blank
+      url_only: false
+      url_plain: false
+      rel: '0'
+    third_party_settings: {  }
+    type: link
+    region: content
+  links:
+    weight: 0
+    region: content
+    settings: {  }
+    third_party_settings: {  }
+hidden:
+  field_image_teaser: true
+  langcode: true

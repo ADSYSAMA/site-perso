@@ -1,0 +1,22 @@
+uuid: 00127984-c084-4df3-8636-2a0cb9a455b5
+langcode: fr
+status: true
+dependencies:
+  module:
+    - node
+id: sites_portfolio
+label: 'Sites portfolio'
+type: 'canonical_entities:node'
+pattern: '/portfolio/[node:title]'
+selection_criteria:
+  881e9ca4-9f15-4b8d-920d-1a69cbd5470d:
+    id: node_type
+    bundles:
+      site_portfolio: site_portfolio
+    negate: false
+    context_mapping:
+      node: node
+    uuid: 881e9ca4-9f15-4b8d-920d-1a69cbd5470d
+selection_logic: and
+weight: -5
+relationships: {  }

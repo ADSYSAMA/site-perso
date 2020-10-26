@@ -10344,6 +10344,10 @@ img {
   margin-left: 0;
 }
 
+.breadcrumb {
+  margin-bottom: 0;
+}
+
 @media (max-width: 992px) {
   header {
     flex-direction: column;
@@ -10857,6 +10861,67 @@ figure.effect-lily:hover h2 {
   margin-right: 25px;
 }
 
+.node-site-portfolio {
+  background-color: #e9ecef;
+  padding: 30px;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+.node-site-portfolio .logo {
+  position: absolute;
+  top: 30px;
+  right: 30px;
+}
+.node-site-portfolio > a {
+  margin: 20px 0;
+  text-decoration: underline;
+}
+.node-site-portfolio .contenu {
+  padding: 20px 0;
+  width: 70%;
+}
+.node-site-portfolio .swiper-container {
+  width: 100%;
+  height: 100%;
+}
+.node-site-portfolio .swiper-container .swiper-slide {
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.node-site-portfolio .swiper-container .swiper-slide img {
+  width: 80%;
+}
+
+.view-portfolio {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+.view-portfolio .effect-lily {
+  margin: 0 0 20px;
+}
+.view-portfolio .effect-lily h2 {
+  background-color: #457b9d;
+  width: fit-content;
+  padding: 10px;
+}
+@media (max-width: 480px) {
+  .view-portfolio .effect-lily {
+    min-width: unset;
+    width: 100%;
+  }
+}
+@media (max-width: 768px) {
+  .view-portfolio {
+    justify-content: center;
+  }
+}
+
 .strate-cards .col-12 {
   min-height: 300px;
 }
@@ -10887,17 +10952,11 @@ figure.effect-lily:hover h2 {
 .strate-swiper {
   border-top: 0.7px solid #457b9d !important;
 }
-
-.view-display-id-page_accueil {
-  border-top: 0.7px solid #457b9d !important;
-}
-
-.swiper-container {
+.strate-swiper .swiper-container {
   width: 100%;
   height: 100%;
 }
-
-.swiper-slide {
+.strate-swiper .swiper-slide {
   text-align: center;
   font-size: 18px;
   height: unset !important;
@@ -10914,21 +10973,25 @@ figure.effect-lily:hover h2 {
   -webkit-align-items: center;
   align-items: center;
 }
-.swiper-slide img {
+.strate-swiper .swiper-slide img {
   filter: blur(0.15rem);
   transform: scale(1.05);
   transition: 0.5s;
 }
-.swiper-slide img:hover {
+.strate-swiper .swiper-slide img:hover {
   filter: blur(0);
   transform: scale(1);
   transition: 0.5s;
 }
 @media (max-width: 992px) {
-  .swiper-slide img {
+  .strate-swiper .swiper-slide img {
     filter: blur(0);
     transform: scale(1);
   }
+}
+
+.view-display-id-page_accueil {
+  border-top: 0.7px solid #457b9d !important;
 }
 
 /*# sourceMappingURL=style.css.map */

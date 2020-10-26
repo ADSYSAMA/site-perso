@@ -65,6 +65,10 @@ img {
   margin-left: 0;
 }
 
+.breadcrumb {
+  margin-bottom: 0;
+}
+
 @media (max-width: $screen-min) {
   header {
     flex-direction: column;

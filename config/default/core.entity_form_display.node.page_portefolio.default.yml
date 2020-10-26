@@ -4,11 +4,9 @@ status: true
 dependencies:
   config:
     - field.field.node.page_portefolio.field_contenu
-    - field.field.node.page_portefolio.field_strates
     - node.type.page_portefolio
   module:
     - field_group
-    - paragraphs
     - path
     - text
 third_party_settings:
@@ -48,18 +46,6 @@ content:
       placeholder: ''
     third_party_settings: {  }
     type: text_textarea
-    region: content
-  field_strates:
-    weight: 3
-    settings:
-      title: Paragraph
-      title_plural: Paragraphs
-      edit_mode: closed
-      add_mode: dropdown
-      form_display_mode: default
-      default_paragraph_type: _none
-    third_party_settings: {  }
-    type: entity_reference_paragraphs
     region: content
   langcode:
     type: language_select
